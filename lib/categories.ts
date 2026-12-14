@@ -8,6 +8,7 @@ import {
   Youtube,
   GraduationCap,
   Award,
+  MessagesSquare,
   type LucideIcon,
 } from "lucide-react";
 
@@ -90,6 +91,14 @@ export const CATEGORIES: CategoryMeta[] = [
       "Travel grants, rotation scholarships, and other funding for students.",
     icon: Award,
     href: "/resources?category=Other+Scholarships",
+  },
+  {
+    slug: "advice",
+    name: "Advice",
+    description:
+      "Guidance from students, residents, and a program director on the path to neurosurgery.",
+    icon: MessagesSquare,
+    href: "/advice",
   },
 ];
 

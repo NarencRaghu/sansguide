@@ -45,6 +45,11 @@ export function Footer() {
                 </Link>
               </li>
               <li>
+                <Link href="/advice" className="hover:text-teal-700">
+                  Advice
+                </Link>
+              </li>
+              <li>
                 <Link href="/no-home-program" className="hover:text-teal-700">
                   No Home Program
                 </Link>
