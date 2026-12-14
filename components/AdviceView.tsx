@@ -8,25 +8,24 @@ import type { AdvicePerson, AdviceSection } from "@/data/advice";
 
 function PersonCard({ person }: { person: AdvicePerson }) {
   return (
-    <div className="flex items-center gap-4">
+    <div className="flex flex-col items-center gap-5 text-center sm:flex-row sm:items-center sm:text-left">
       {person.photo ? (
-        <div className="relative h-20 w-20 shrink-0 overflow-hidden rounded-full ring-2 ring-navy-100">
-          <Image
-            src={person.photo}
-            alt={person.name}
-            fill
-            sizes="80px"
-            className="object-cover"
-          />
-        </div>
+        <Image
+          src={person.photo}
+          alt={person.name}
+          width={400}
+          height={500}
+          sizes="192px"
+          className="h-auto w-44 shrink-0 rounded-2xl object-contain shadow-card ring-1 ring-navy-100 sm:w-48"
+        />
       ) : (
-        <div className="flex h-20 w-20 shrink-0 items-center justify-center rounded-full bg-navy-100 text-lg font-semibold text-navy-500">
+        <div className="flex h-44 w-44 shrink-0 items-center justify-center rounded-2xl bg-navy-100 text-3xl font-semibold text-navy-500">
           {person.name.charAt(0)}
         </div>
       )}
       <div>
-        <p className="text-base font-semibold text-navy-900">{person.name}</p>
-        <p className="text-sm text-navy-500">{person.role}</p>
+        <p className="text-lg font-semibold text-navy-900">{person.name}</p>
+        <p className="mt-0.5 text-sm text-navy-500">{person.role}</p>
       </div>
     </div>
   );
@@ -40,7 +39,7 @@ function Section({ section }: { section: AdviceSection }) {
       </h2>
 
       {section.person && (
-        <div className="mt-4 rounded-xl border border-navy-100 bg-navy-50/40 p-5">
+        <div className="mt-5 rounded-2xl border border-navy-100 bg-gradient-to-br from-navy-50/60 to-teal-50/30 p-6 sm:p-8">
           <PersonCard person={section.person} />
         </div>
       )}
