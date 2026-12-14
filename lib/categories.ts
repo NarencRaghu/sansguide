@@ -9,6 +9,7 @@ import {
   GraduationCap,
   Award,
   MessagesSquare,
+  CalendarDays,
   type LucideIcon,
 } from "lucide-react";
 
@@ -91,6 +92,14 @@ export const CATEGORIES: CategoryMeta[] = [
       "Travel grants, rotation scholarships, and other funding for students.",
     icon: Award,
     href: "/resources?category=Other+Scholarships",
+  },
+  {
+    slug: "conferences",
+    name: "Conferences",
+    description:
+      "Meetings where medical students can present research posters and oral presentations.",
+    icon: CalendarDays,
+    href: "/conferences",
   },
   {
     slug: "advice",
