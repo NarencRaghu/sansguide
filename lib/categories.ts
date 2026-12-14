@@ -7,6 +7,7 @@ import {
   Compass,
   Youtube,
   GraduationCap,
+  Award,
   type LucideIcon,
 } from "lucide-react";
 
@@ -82,6 +83,14 @@ export const CATEGORIES: CategoryMeta[] = [
     icon: GraduationCap,
     href: "/research-fellowships",
   },
+  {
+    slug: "other-scholarships",
+    name: "Other Scholarships",
+    description:
+      "Travel grants, rotation scholarships, and other funding for students.",
+    icon: Award,
+    href: "/resources?category=Other+Scholarships",
+  },
 ];
 
 /** Canonical category names used to populate directory filters. */
@@ -94,4 +103,5 @@ export const DIRECTORY_CATEGORIES = [
   "Community",
   "Without a Home Program",
   "YouTube",
+  "Other Scholarships",
 ];

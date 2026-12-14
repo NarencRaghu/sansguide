@@ -592,6 +592,23 @@
     "postLinks": []
   },
   {
+    "id": "r246",
+    "name": "Cedars-Sinai Neurosurgery Medical Student Travel Grant",
+    "description": "$2,500 for travel and housing during a neurosurgery sub-internship.",
+    "url": "",
+    "access": "",
+    "organization": "Cedars-Sinai Medical Center",
+    "categories": [
+      "Other Scholarships"
+    ],
+    "rawCategories": [
+      "Scholarship"
+    ],
+    "noHomeStatus": "unknown",
+    "sources": [],
+    "postLinks": []
+  },
+  {
     "id": "r002",
     "name": "Cincinnati Neurosurgery Gap Year Scholars Program",
     "description": "Year long program between M3/OSMS3 and M4/OMS4 years offered to two medical students commited to neurosrugery.The program offers clinical exposure, research opportunities, and mentorship. Students receive $50,000 in funding and research-related expenses are covered",
@@ -1026,7 +1043,9 @@
     "url": "https://neurosurgery.medicine.uiowa.edu/education/medical-student-education-0/visiting-medical-student-education",
     "access": "Completed third year at an LCME-accredited institution outside Iowa. DO students explicitly ineligible. Competitive award; amount not stated",
     "organization": "Founder not listed; provider: University of Iowa Department of Neurosurgery",
-    "categories": [],
+    "categories": [
+      "Other Scholarships"
+    ],
     "rawCategories": [
       "Clinical exposure"
     ],
@@ -1136,6 +1155,23 @@
     ]
   },
   {
+    "id": "r247",
+    "name": "MedStar Georgetown Diversity Visiting Student Rotation Scholarship",
+    "description": "Scholarship supporting visiting students, including neurosurgery rotations, at MedStar Georgetown.",
+    "url": "https://meded.georgetown.edu/diversityequityandinclusion/studentorganizations/medstar-health-academic-affairs-diversity-visiting-student-rotation-scholarship/",
+    "access": "",
+    "organization": "MedStar Georgetown University Hospital",
+    "categories": [
+      "Other Scholarships"
+    ],
+    "rawCategories": [
+      "Scholarship"
+    ],
+    "noHomeStatus": "unknown",
+    "sources": [],
+    "postLinks": []
+  },
+  {
     "id": "r065",
     "name": "Mehlman Medical HY Neuroanatomy PDF",
     "description": "Freely available targeted USMLE neuroanatomy review PDF; focused medical-student review rather than operative techniques.",
@@ -1231,7 +1267,7 @@
     "access": "There is an application that requires statement of purpose, project proposal, CV, one support letter, two reccomendation letters, in good standing.",
     "organization": "Mission:Brain",
     "categories": [
-      "Research Opportunities"
+      "Other Scholarships"
     ],
     "rawCategories": [
       "Scholarship, research"
@@ -1251,7 +1287,9 @@
     "url": "https://www.missionbrain.org/scholarships-folder/scholarships",
     "access": "Competitive scholarship-specific eligibility. Some awards are for residents or junior surgeons and do not qualify for this review",
     "organization": "Individual scholarship founders not stated. Organizer: mission:BRAIN",
-    "categories": [],
+    "categories": [
+      "Other Scholarships"
+    ],
     "rawCategories": [
       "Education; Clinical exposure; Mentorship and networking"
     ],
@@ -1285,17 +1323,18 @@
   {
     "id": "r028",
     "name": "Multi-institution Summer Research Scholarship in Neurosurgery",
-    "description": "Collaborating departments offer summer research for students with limited access to neurosurgical mentorship",
+    "description": "A nine-week summer neurosurgery research program coordinated across multiple institutions, including Miami, Pitt, and Minnesota, pairing students with mentors for research, clinical shadowing, and educational conferences. Aimed primarily at first- and second-year students with limited access to neurosurgical mentorship.",
     "url": "https://med.miami.edu/departments/neurosurgery/medical-student-summer-research-scholarship-in-neurosurgery",
     "access": "Primarily between M1 and M2; selection and host placement required. Calgary participation has Canadian eligibility restrictions.",
     "organization": "Founder not listed; sponsor: participating neurosurgery departments",
     "categories": [
-      "Research Opportunities"
+      "Research Opportunities",
+      "Without a Home Program"
     ],
     "rawCategories": [
       "Research opportunities; Mentorship and networking"
     ],
-    "noHomeStatus": "no",
+    "noHomeStatus": "yes",
     "sources": [
       "Google"
     ],
@@ -1341,30 +1380,6 @@
     "noHomeStatus": "unknown",
     "sources": [],
     "postLinks": []
-  },
-  {
-    "id": "r070",
-    "name": "Neurosrugery Research and Education Foundation (NREF) Medical student Summer Research Program",
-    "description": "Funded summer neurosurgery resesarch program. Connects students with mentor to do project with.",
-    "url": "https://nref.org/research/medical-student-fellowships/",
-    "access": "Online application containing 3 letteres of reference, purpose statement, student goals, information on research project.",
-    "organization": "Neurosurgery Research and Education Foundation",
-    "categories": [
-      "Mentorship & Networking",
-      "Research Opportunities"
-    ],
-    "rawCategories": [
-      "Research and mentorship"
-    ],
-    "noHomeStatus": "no",
-    "sources": [
-      "Instagram",
-      "Twitter"
-    ],
-    "postLinks": [
-      "https://www.instagram.com/p/DeKKwIzESuP/?utm_source=ig_web_copy_link&cplk=MzRlODBiNWFlZA==&srtk=MzRlODBiNWFlZA==",
-      "https://x.com/TheJNS/status/1897808217188491485?s=20"
-    ]
   },
   {
     "id": "r036",
@@ -1753,6 +1768,23 @@
     "postLinks": []
   },
   {
+    "id": "r248",
+    "name": "Penn Visiting Clerkship and Mentorship Program",
+    "description": "Includes neurosurgery and provides up to $2,000 for travel and housing, with mentorship for visiting students.",
+    "url": "https://www.allianceofminorityphysicians.org/penn-visiting-clerkship-program.html",
+    "access": "",
+    "organization": "University of Pennsylvania",
+    "categories": [
+      "Other Scholarships"
+    ],
+    "rawCategories": [
+      "Scholarship"
+    ],
+    "noHomeStatus": "unknown",
+    "sources": [],
+    "postLinks": []
+  },
+  {
     "id": "r203",
     "name": "Pitt Neurosurgery Infographics Resource Guide",
     "description": "Free visual summaries of neurosurgical topics made by University of Pittsburgh faculty.",
@@ -1768,28 +1800,6 @@
     "noHomeStatus": "unknown",
     "sources": [],
     "postLinks": []
-  },
-  {
-    "id": "r099",
-    "name": "Pitt Neurosurgery Medical Student Summer Research Scholarship",
-    "description": "9 week neurosurgery research program coordinated across multiple institutions for medical students to partake in before residency",
-    "url": "https://med.miami.edu/departments/neurosurgery/medical-student-summer-research-scholarship-in-neurosurgery",
-    "access": "Mostly for first and second year medical students without access to neurosurgery resesarch/exposure. Involves an application and virtual interview.",
-    "organization": "multi-institutional program",
-    "categories": [
-      "Research Opportunities",
-      "Without a Home Program"
-    ],
-    "rawCategories": [
-      "Research, mentorship, and clinical exposure"
-    ],
-    "noHomeStatus": "yes",
-    "sources": [
-      "Twitter"
-    ],
-    "postLinks": [
-      "https://x.com/PittNeurosurg/status/1886445551505346998?s=20"
-    ]
   },
   {
     "id": "r071",
@@ -1909,53 +1919,14 @@
     ]
   },
   {
-    "id": "r048",
-    "name": "Rhoton Collection (AANS/NREF)",
-    "description": "Free high-resolution microanatomy image and video collection plus interactive anatomical atlas.",
-    "url": "https://www.aans.org/education-publications/references/the-rhoton-collection/",
-    "access": "Free/public; attribution required for reuse.",
-    "organization": "Albert L. Rhoton Jr.; AANS/NREF",
-    "categories": [
-      "Education"
-    ],
-    "rawCategories": [
-      "Education"
-    ],
-    "noHomeStatus": "general",
-    "sources": [
-      "Reddit"
-    ],
-    "postLinks": [
-      "https://www.reddit.com/r/medicalschool/comments/p56ovj/"
-    ]
-  },
-  {
     "id": "r024",
-    "name": "Rochester Rusyniak Summer Fellowship",
-    "description": "Summer clinical or translational neurosurgery research with faculty mentorship",
+    "name": "Rochester Rusyniak Memorial Medical Student Research Fellowship",
+    "description": "The University of Rochester's Rusyniak Memorial fellowships support clinical or translational neurosurgery research with a Rochester faculty mentor. A summer award funds a 6 to 12 week project; a year-long award supports a dedicated research year.",
     "url": "https://www.urmc.rochester.edu/education/graduate-medical-education/prospective-residents/neurosurgery/fellowship-opportunity",
     "access": "Years 1–3 at accredited US/Canadian medical schools. Mentor pairing and proposal required. $6,000 award; at least six weeks",
     "organization": "Founder not listed; University of Rochester; director Melissa LoPresti; honors W. George Rusyniak",
     "categories": [
-      "Research Opportunities"
-    ],
-    "rawCategories": [
-      "Research opportunities"
-    ],
-    "noHomeStatus": "no",
-    "sources": [
-      "Google"
-    ],
-    "postLinks": []
-  },
-  {
-    "id": "r025",
-    "name": "Rochester Rusyniak Year-Long Fellowship",
-    "description": "Year-out research award supervised by Rochester neurosurgery faculty",
-    "url": "https://www.urmc.rochester.edu/education/graduate-medical-education/prospective-residents/neurosurgery/fellowship-opportunity",
-    "access": "Years 1–3 at accredited US/Canadian schools; existing Rochester neurosurgery relationship and productive research record. Up to $30,000",
-    "organization": "Founder not listed; University of Rochester; director Melissa LoPresti",
-    "categories": [
+      "Research Opportunities",
       "Research Fellowships"
     ],
     "rawCategories": [
@@ -2328,7 +2299,9 @@
     "url": "https://www.uclahealth.org/departments/neurosurgery/education/clerkships-sub-internships/neurosurgery-scholarship",
     "access": "Upcoming fourth-year students at accredited US medical schools, VSLO eligibility and essay; up to $3,000 reimbursement. Apply at least 60 days before rotation",
     "organization": "Founder not listed; provider: UCLA Department of Neurosurgery",
-    "categories": [],
+    "categories": [
+      "Other Scholarships"
+    ],
     "rawCategories": [
       "Clinical exposure"
     ],
@@ -2356,28 +2329,6 @@
     "postLinks": []
   },
   {
-    "id": "r073",
-    "name": "University of Minnesota Medical Student Summer Research Scholarship in Neurosurgery",
-    "description": "9 week neurosurgery research program coordinated across multiple institutions for medical students to partake in before residency.",
-    "url": "https://med.miami.edu/departments/neurosurgery/medical-student-summer-research-scholarship-in-neurosurgery",
-    "access": "Mostly for first and second year medical students without access to neurosurgery resesarch/exposure. Involves an application and virtual interview.",
-    "organization": "Multi-institutional program",
-    "categories": [
-      "Research Opportunities",
-      "Without a Home Program"
-    ],
-    "rawCategories": [
-      "Research, mentorship, and clinical exposure"
-    ],
-    "noHomeStatus": "yes",
-    "sources": [
-      "Instagram"
-    ],
-    "postLinks": [
-      "https://www.instagram.com/p/DUqq3GqEZLM/?utm_source=ig_web_copy_link&vrfl=MzRlODBiNWFlZA==&srtk=MzRlODBiNWFlZA=="
-    ]
-  },
-  {
     "id": "r046",
     "name": "UpSurgeOn Neurosurgery",
     "description": "Neurosurgery-specific 3D anatomy and surgical planning/simulation app.",
@@ -2396,30 +2347,6 @@
     ],
     "postLinks": [
       "https://www.reddit.com/r/Neurosurgery/comments/108am4y/"
-    ]
-  },
-  {
-    "id": "r081",
-    "name": "URMC Rusyniak Memorial Medical Student Research Fellowship",
-    "description": "Funded neurosurgery reseasrch fellowship that allows students to partake in clinical or translational resesarch with a faculty member at URMC. There is both a year-long and summer internship available.",
-    "url": "https://www.urmc.rochester.edu/education/graduate-medical-education/prospective-residents/neurosurgery/fellowship-opportunity",
-    "access": "Must be a first, second, or third year medical student at an accredited medical school in the U.S. or Canada. Students should have an established relationship with the neurosurgery department at URMC. Students encouraged to email Rusyniak_Fellowship@URMC.Rochester.edu for more information. There is an application that requires a personal statement, resesarch proposal, letter from mentor, and letter outside of mentorship paring.",
-    "organization": "University of Rochester Neurosurgery department.",
-    "categories": [
-      "Research Fellowships"
-    ],
-    "rawCategories": [
-      "Resesarch",
-      "Research"
-    ],
-    "noHomeStatus": "no",
-    "sources": [
-      "Instagram",
-      "Twitter"
-    ],
-    "postLinks": [
-      "https://www.instagram.com/p/DKijt6IO7zO/?utm_source=ig_web_copy_link&cplk=NTc4MTIwNjQ2YQ==",
-      "https://x.com/URNeurosurgery/status/1917632911303417991?a=lXZtpLUrrdliK9-ynd4&s=20"
     ]
   },
   {
@@ -2466,7 +2393,7 @@
     "access": "Open to medical students and residents. There is a google form application to fill out that is linked in the post.",
     "organization": "Underrepresented Women in Neurosurgery",
     "categories": [
-      "Mentorship & Networking"
+      "Other Scholarships"
     ],
     "rawCategories": [
       "Mentorship, education, networking"
@@ -2741,5 +2668,22 @@
     "postLinks": [
       "https://www.instagram.com/p/DQ5FitfEsDT/?utm_source=ig_web_copy_link&srtk=MzRlODBiNWFlZA=="
     ]
+  },
+  {
+    "id": "r249",
+    "name": "Yale Visiting Student Scholarship",
+    "description": "$1,500 or more toward a Yale rotation, which pairs with the Yale neurosurgery sub-internship.",
+    "url": "https://medicine.yale.edu/md-program/visiting-students/us/visiting-diversity-scholarship/",
+    "access": "",
+    "organization": "Yale School of Medicine",
+    "categories": [
+      "Other Scholarships"
+    ],
+    "rawCategories": [
+      "Scholarship"
+    ],
+    "noHomeStatus": "unknown",
+    "sources": [],
+    "postLinks": []
   }
 ]
