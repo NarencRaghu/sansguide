@@ -376,6 +376,23 @@
     "postLinks": []
   },
   {
+    "id": "r252",
+    "name": "Alfred Uihlein Family Professorship Summer Research Fellowship (Mayo Clinic)",
+    "description": "An eight to ten week summer research fellowship with the Mayo Clinic Department of Neurologic Surgery, including seminars and mentorship. Application via the Mayo portal.",
+    "url": "https://college.mayo.edu/academics/office-of-education-engagement-and-outreach/programs/alfred-uihlein-family-professorship-in-neurologic-surgery-program/",
+    "access": "First- or second-year medical students. Applications typically open early February.",
+    "organization": "Mayo Clinic",
+    "categories": [
+      "Research Opportunities"
+    ],
+    "rawCategories": [
+      "Research"
+    ],
+    "noHomeStatus": "unknown",
+    "sources": [],
+    "postLinks": []
+  },
+  {
     "id": "r090",
     "name": "Annual Neurosurgery Med Student Social",
     "description": "Networking event for medical students interested in neurosurgery.",
@@ -556,7 +573,7 @@
     "id": "r088",
     "name": "BRAINterns Annual Webinar Series at Lenox Hill Neurosurgery",
     "description": "Recurring neurosurgery webinar that features exposure and connection with neurosurgeons and researchers.",
-    "url": "",
+    "url": "https://www.brainterns.com/",
     "access": "The virtual series is open to anyone who is interested in learning. There is a sign-up link in the account's bio when the webinar is nearing.",
     "organization": "Lenox Hill Hospital/Northwell Neurosurgery",
     "categories": [
@@ -586,6 +603,23 @@
     ],
     "rawCategories": [
       "YouTube"
+    ],
+    "noHomeStatus": "unknown",
+    "sources": [],
+    "postLinks": []
+  },
+  {
+    "id": "r257",
+    "name": "BWH STARS: Summer Training in Academic Research and Scholarship",
+    "description": "An eight-week summer research placement at Brigham and Women's Hospital where neuro-related projects can be requested. Stipend plus housing. Focused on students underrepresented in medicine.",
+    "url": "https://www.pathwaystoscience.org/programhub.aspx?sort=SUM-BrighamandWomensHarvardMed-STARS",
+    "access": "College and first-year medical students underrepresented in medicine.",
+    "organization": "Brigham and Women's Hospital",
+    "categories": [
+      "Research Opportunities"
+    ],
+    "rawCategories": [
+      "Research"
     ],
     "noHomeStatus": "unknown",
     "sources": [],
@@ -755,6 +789,40 @@
     "postLinks": []
   },
   {
+    "id": "r258",
+    "name": "CUPID: Summer Translational Oncology Program",
+    "description": "A roughly eight-week lab-based, equity-focused oncology research program at the Johns Hopkins Sidney Kimmel Comprehensive Cancer Center, where neuro-oncology projects are possible. Stipend varies by year.",
+    "url": "https://cupid.jhmi.edu/",
+    "access": "Rising second-year medical students.",
+    "organization": "Johns Hopkins University",
+    "categories": [
+      "Research Opportunities"
+    ],
+    "rawCategories": [
+      "Research"
+    ],
+    "noHomeStatus": "unknown",
+    "sources": [],
+    "postLinks": []
+  },
+  {
+    "id": "r253",
+    "name": "David E. Rogers Student Fellowship Award",
+    "description": "A 10 to 12 week summer fellowship from the New York Academy of Medicine for community-impact projects nationwide, which can be scoped to neurosurgery-related quality or systems work. $4,000 fellowship.",
+    "url": "https://www.nyam.org/fellows-grants/grants-awards/student-grants/david-e-rogers-student-fellowship-award/",
+    "access": "Rising second-year medical students (summer after MS1).",
+    "organization": "New York Academy of Medicine",
+    "categories": [
+      "Research Opportunities"
+    ],
+    "rawCategories": [
+      "Research"
+    ],
+    "noHomeStatus": "unknown",
+    "sources": [],
+    "postLinks": []
+  },
+  {
     "id": "r056",
     "name": "Doximity Residency Navigator",
     "description": "Residency directory with specialty comparisons, reported ratings, research output, and program profiles.",
@@ -896,6 +964,23 @@
     ]
   },
   {
+    "id": "r254",
+    "name": "Gold Student Summer Fellowships",
+    "description": "A roughly 10-week project-based summer fellowship from the Arnold P. Gold Foundation for humanistic and community projects, which can be tailored to neurosurgery patient populations. Up to $4,000 fellowship.",
+    "url": "https://www.gold-foundation.org/programs/student-summer-fellowships/",
+    "access": "Medical students; project-based, nationwide placements.",
+    "organization": "Arnold P. Gold Foundation",
+    "categories": [
+      "Research Opportunities"
+    ],
+    "rawCategories": [
+      "Research"
+    ],
+    "noHomeStatus": "unknown",
+    "sources": [],
+    "postLinks": []
+  },
+  {
     "id": "r210",
     "name": "Guidance for Finding Research and Conferences",
     "description": "",
@@ -908,6 +993,23 @@
     ],
     "rawCategories": [
       "YouTube"
+    ],
+    "noHomeStatus": "unknown",
+    "sources": [],
+    "postLinks": []
+  },
+  {
+    "id": "r259",
+    "name": "Harvard Catalyst Visiting Research Internship Program (VRIP)",
+    "description": "An eight-week clinical and translational research internship through Harvard Catalyst, where neuro and neurosurgery mentors can be requested. Stipend varies. Focused on students underrepresented in medicine.",
+    "url": "https://catalyst.harvard.edu/diversity-inclusion/vrip/online-application-instructions-vrip/",
+    "access": "First- and second-year medical students; U.S. citizen or permanent resident.",
+    "organization": "Harvard Catalyst",
+    "categories": [
+      "Research Opportunities"
+    ],
+    "rawCategories": [
+      "Research"
     ],
     "noHomeStatus": "unknown",
     "sources": [],
@@ -1133,6 +1235,23 @@
     "postLinks": []
   },
   {
+    "id": "r260",
+    "name": "Med Students SOAR: Summer in Oncology at Anderson Research",
+    "description": "An 8 to 10 week oncology research program at MD Anderson Cancer Center that can align with neuro-oncology and neurosurgery interests. NCI R25-funded.",
+    "url": "https://www.mdanderson.org/education-training/research-training/early-career-pathway-programs/summer-research-programs/programs/medical-students-soar-program.html",
+    "access": "First-year medical students.",
+    "organization": "MD Anderson Cancer Center",
+    "categories": [
+      "Research Opportunities"
+    ],
+    "rawCategories": [
+      "Research"
+    ],
+    "noHomeStatus": "unknown",
+    "sources": [],
+    "postLinks": []
+  },
+  {
     "id": "r096",
     "name": "MedSchool Mentor webinar series",
     "description": "Virtual webinars that feature a variety of topics and speakers in neurosurgery. There are new events posted on the account's page as they come up, and previous recordings are available on their YouTube page",
@@ -1191,6 +1310,23 @@
     "postLinks": [
       "https://www.reddit.com/r/medicalschool/comments/1ih645w/"
     ]
+  },
+  {
+    "id": "r256",
+    "name": "MGH Summer Research Trainee Program (SRTP)",
+    "description": "An eight-week mentored research program with didactics at Massachusetts General Hospital's Center for Diversity and Inclusion, with matching by research interest, including neurosurgery and neuro-oncology labs. $5,000 stipend plus free housing. Focused on students underrepresented in medicine.",
+    "url": "https://www.massgeneral.org/cdi/programs/students/summer-research-trainee-program-srtp",
+    "access": "Medical students; U.S. citizen or permanent resident.",
+    "organization": "Massachusetts General Hospital",
+    "categories": [
+      "Research Opportunities"
+    ],
+    "rawCategories": [
+      "Research"
+    ],
+    "noHomeStatus": "unknown",
+    "sources": [],
+    "postLinks": []
   },
   {
     "id": "r069",
@@ -1319,6 +1455,23 @@
     "postLinks": [
       "https://www.reddit.com/r/medicalschool/comments/1gm2z8q/"
     ]
+  },
+  {
+    "id": "r255",
+    "name": "MSTAR: Medical Student Training in Aging Research",
+    "description": "An 8 to 12 week summer program in aging and geriatrics research across multiple U.S. training sites, where neurodegeneration and outcomes projects are possible. Stipend varies by site.",
+    "url": "https://www.afar.org/grants/mstar",
+    "access": "First- and second-year medical students (rising MS2 focus).",
+    "organization": "American Federation for Aging Research",
+    "categories": [
+      "Research Opportunities"
+    ],
+    "rawCategories": [
+      "Research"
+    ],
+    "noHomeStatus": "unknown",
+    "sources": [],
+    "postLinks": []
   },
   {
     "id": "r028",
@@ -1823,6 +1976,23 @@
     ]
   },
   {
+    "id": "r251",
+    "name": "Ramnath Student Fellowship (University of Michigan Neurosurgery)",
+    "description": "A four-week summer clinical rotation elective with the University of Michigan Department of Neurosurgery. Competitive selection; contact the coordinator listed on the program page.",
+    "url": "https://medschool.umich.edu/departments/neurosurgery/education/undergraduate-medical-student-programs",
+    "access": "Medical students; competitive selection. Applications open each January.",
+    "organization": "University of Michigan",
+    "categories": [
+      "Research Opportunities"
+    ],
+    "rawCategories": [
+      "Research"
+    ],
+    "noHomeStatus": "unknown",
+    "sources": [],
+    "postLinks": []
+  },
+  {
     "id": "r078",
     "name": "RCSI Mentorship Program",
     "description": "Opporunity for students interested in neurosurgery, neuoscience, or neurology to connect with a mentor.",
@@ -2318,6 +2488,23 @@
     "url": "https://med.uc.edu/depart/neurosurgery/research/research-opportunities",
     "access": "",
     "organization": "University of Cincinnati",
+    "categories": [
+      "Research Opportunities"
+    ],
+    "rawCategories": [
+      "Research"
+    ],
+    "noHomeStatus": "unknown",
+    "sources": [],
+    "postLinks": []
+  },
+  {
+    "id": "r250",
+    "name": "University of Utah Neurosurgery Summer Internship",
+    "description": "An eight-week summer program aimed at improving diversity in neurosurgery, pairing neurosurgical clinical immersion (OR shadowing, rounds) with high-level research. Structured mentorship; students present a case and report at the end. $8,000 stipend intended to cover airfare, housing, and living costs.",
+    "url": "https://medicine.utah.edu/neurosurgery/news/2025/06/innovative-program-offers-neurosurgical-experience-medical-students-las",
+    "access": "Medical students (MS1 to MS4). Roughly two months, flexible July to August.",
+    "organization": "University of Utah",
     "categories": [
       "Research Opportunities"
     ],
