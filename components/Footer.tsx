@@ -36,7 +36,7 @@ export function Footer() {
               </li>
               <li>
                 <Link href="/research-fellowships" className="hover:text-teal-700">
-                  Research Fellowships
+                  Research Fellow Positions
                 </Link>
               </li>
               <li>

@@ -6,7 +6,7 @@ import { ResourceCard } from "@/components/ResourceCard";
 import { resources } from "@/lib/data";
 
 const FELLOWSHIPS = resources
-  .filter((r) => r.categories.includes("Research Fellowships"))
+  .filter((r) => r.categories.includes("Research fellow position"))
   .sort((a, b) => a.name.localeCompare(b.name));
 
 export function FellowshipDirectory() {

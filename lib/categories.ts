@@ -78,7 +78,7 @@ export const CATEGORIES: CategoryMeta[] = [
   },
   {
     slug: "research-fellowships",
-    name: "Research Fellowships",
+    name: "Research fellow position",
     description: "Research-year opportunities and research fellow positions.",
     icon: GraduationCap,
     href: "/research-fellowships",
@@ -97,7 +97,7 @@ export const CATEGORIES: CategoryMeta[] = [
 export const DIRECTORY_CATEGORIES = [
   "Mentorship & Networking",
   "Research Opportunities",
-  "Research Fellowships",
+  "Research fellow position",
   "Education",
   "Application & Match Guidance",
   "Community",

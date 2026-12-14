@@ -49,7 +49,7 @@ const SECTIONS: Section[] = [
     blurb:
       "Dedicated gap-year and research-fellow positions, some created specifically for students without a home program.",
     icon: GraduationCap,
-    categories: ["Research Fellowships"],
+    categories: ["Research fellow position"],
   },
   {
     key: "applications",
@@ -167,7 +167,7 @@ export default function NoHomeProgramPage() {
             href="/research-fellowships"
             className="mt-4 inline-flex items-center gap-2 rounded-xl bg-navy-700 px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-navy-800"
           >
-            Browse Research Fellowships
+            Browse Research Fellow Positions
             <ArrowRight className="h-4 w-4" />
           </Link>
         </div>

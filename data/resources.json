@@ -626,6 +626,23 @@
     "postLinks": []
   },
   {
+    "id": "r263",
+    "name": "Carolyn L. Kuckein Student Research Fellowship",
+    "description": "An Alpha Omega Alpha fellowship supporting a mentored research project for medical students, which can be scoped to neurosurgery. Provides a stipend for a dedicated research experience.",
+    "url": "https://www.alphaomegaalpha.org/awards-programs/for-students/carolyn-l-kuckein-student-research-fellowship/",
+    "access": "Medical students at institutions with an active AOA chapter; requires a faculty mentor and research proposal.",
+    "organization": "Alpha Omega Alpha Honor Medical Society",
+    "categories": [
+      "Research Opportunities"
+    ],
+    "rawCategories": [
+      "Research"
+    ],
+    "noHomeStatus": "unknown",
+    "sources": [],
+    "postLinks": []
+  },
+  {
     "id": "r246",
     "name": "Cedars-Sinai Neurosurgery Medical Student Travel Grant",
     "description": "$2,500 for travel and housing during a neurosurgery sub-internship.",
@@ -650,7 +667,7 @@
     "access": "MD/DO students without a home neurosurgery residency; competitive application. $50,000 participant funding. Lab covers research expenses",
     "organization": "Founder not listed; Joint hosts: Cincinnati Children's and University of Cincinnati. Director: Francesco Mangano",
     "categories": [
-      "Research Fellowships",
+      "Research fellow position",
       "Without a Home Program"
     ],
     "rawCategories": [
@@ -756,7 +773,7 @@
     "access": "Graduate of LCME accredited medical school and application that involves a CV, letter of interest, passed USLME/COMLEX, 3 letters of recommendation, and transcript",
     "organization": "University of Arizona Neurosurgery",
     "categories": [
-      "Research Fellowships"
+      "Research fellow position"
     ],
     "rawCategories": [
       "Clinical Exposure, networking, and neurosurgery"
@@ -962,6 +979,23 @@
     "postLinks": [
       "https://www.reddit.com/r/medicalschool/comments/17um1vq/"
     ]
+  },
+  {
+    "id": "r261",
+    "name": "Germanwala Lab Skull Base Research Fellowship",
+    "description": "Two paid, year-long skull-base research fellowship positions (July to June) in the Germanwala Lab at Loyola, covering skull-base and brain-tumor research, artificial intelligence, tumor genetics, immunotherapy, and clinical outcomes.",
+    "url": "https://www.loyolamedicine.org/gme/residencies/neurosurgery/germanwala-laboratory",
+    "access": "Two paid year-long positions, July to June. Rolling review in March and April. Contact the research fellows and residency coordinator to apply.",
+    "organization": "Loyola University Medical Center (Dr. Anand Germanwala)",
+    "categories": [
+      "Research fellow position"
+    ],
+    "rawCategories": [
+      "Research"
+    ],
+    "noHomeStatus": "unknown",
+    "sources": [],
+    "postLinks": []
   },
   {
     "id": "r254",
@@ -1206,7 +1240,7 @@
     "access": "US medical student or medical graduate; application through university jobs portal, typically March–April. Salary/stipend and costs not stated",
     "organization": "Founder not listed; University of Maryland; fellowship named for Charles Bagley Jr",
     "categories": [
-      "Research Opportunities"
+      "Research fellow position"
     ],
     "rawCategories": [
       "Research opportunities"
@@ -1962,7 +1996,7 @@
     "access": "MD required. Apply by email to Meredith.L.Hamilton@uth.tmc.edu",
     "organization": "UT Health Houston Neurosrugery Departmetn",
     "categories": [
-      "Research Fellowships"
+      "Research fellow position"
     ],
     "rawCategories": [
       "Clinical exposure and netowrking"
@@ -2097,7 +2131,7 @@
     "organization": "Founder not listed; University of Rochester; director Melissa LoPresti; honors W. George Rusyniak",
     "categories": [
       "Research Opportunities",
-      "Research Fellowships"
+      "Research fellow position"
     ],
     "rawCategories": [
       "Research opportunities"
@@ -2482,6 +2516,23 @@
     "postLinks": []
   },
   {
+    "id": "r262",
+    "name": "UIC Neurosurgery Research Fellowship",
+    "description": "Research fellowship opportunities, when available, for medical students, residents, and postgraduate neurosurgeons at the University of Illinois at Chicago. Fellows join a research team with a faculty mentor for at least six months to one year.",
+    "url": "https://chicago.medicine.uic.edu/neurosurgery/neurosurgery-research/",
+    "access": "Email a CV and letter of interest. At least 6 months. Positions are unpaid; outside funding encouraged. Opportunities depend on availability.",
+    "organization": "University of Illinois at Chicago (UIC) Department of Neurosurgery",
+    "categories": [
+      "Research fellow position"
+    ],
+    "rawCategories": [
+      "Research"
+    ],
+    "noHomeStatus": "unknown",
+    "sources": [],
+    "postLinks": []
+  },
+  {
     "id": "r200",
     "name": "University of Cincinnati M3 Research Fellowship",
     "description": "",
@@ -2640,7 +2691,7 @@
     "access": "Accredited North American medical school, at least two years completed, year off, host faculty sponsor and dean support. $32,000 stipend plus specified research dissemination support",
     "organization": "Founder not listed; host: Weill Cornell; director Mark Souweidane",
     "categories": [
-      "Research Opportunities"
+      "Research fellow position"
     ],
     "rawCategories": [
       "Research opportunities"
