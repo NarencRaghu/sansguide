@@ -2,7 +2,7 @@ import Link from "next/link";
 import {
   Users,
   FlaskConical,
-  Stethoscope,
+  GraduationCap,
   ClipboardCheck,
   Network,
   Heart,
@@ -15,7 +15,7 @@ import type { Resource } from "@/lib/types";
 export const metadata = {
   title: "Without a Home Program | SANSguide",
   description:
-    "Resources for medical students without a home neurosurgery residency program: mentorship, research, clinical exposure, applications, and connections.",
+    "Resources for medical students without a home neurosurgery residency program: mentorship, research, applications, and connections.",
 };
 
 interface Section {
@@ -44,12 +44,12 @@ const SECTIONS: Section[] = [
     categories: ["Research Opportunities"],
   },
   {
-    key: "clinical",
-    title: "Getting clinical exposure",
+    key: "fellowships",
+    title: "Research-year fellowships",
     blurb:
-      "Away rotations, sub-internships, bootcamps, and virtual experiences to see neurosurgery first-hand.",
-    icon: Stethoscope,
-    categories: ["Clinical Exposure"],
+      "Dedicated gap-year and research-fellow positions, some created specifically for students without a home program.",
+    icon: GraduationCap,
+    categories: ["Research Fellowships"],
   },
   {
     key: "applications",
@@ -83,8 +83,6 @@ function sectionResources(section: Section) {
 }
 
 export default function NoHomeProgramPage() {
-  const specificCount = resources.filter(isBuiltForNoHome).length;
-
   return (
     <div>
       {/* Hero */}
@@ -100,13 +98,8 @@ export default function NoHomeProgramPage() {
           <p className="mx-auto mt-4 max-w-2xl text-pretty text-lg leading-relaxed text-navy-500">
             Not having a neurosurgery department at your school makes the path
             harder, not impossible. These resources exist to help you find
-            mentorship, research, clinical exposure, and the connections you
-            need to apply with confidence.
-          </p>
-          <p className="mt-4 text-sm text-navy-500">
-            <span className="font-semibold text-teal-700">{specificCount}</span>{" "}
-            resources in our directory are built specifically for students in
-            your situation.
+            mentorship, research, and the connections you need to apply with
+            confidence.
           </p>
         </div>
       </section>

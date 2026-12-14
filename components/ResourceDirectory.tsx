@@ -158,13 +158,6 @@ export function ResourceDirectory() {
         </div>
       </div>
 
-      {/* Count */}
-      <p className="mb-4 text-sm text-navy-500">
-        Showing{" "}
-        <span className="font-semibold text-navy-800">{filtered.length}</span>{" "}
-        of {resources.length} resources
-      </p>
-
       {/* Results */}
       {filtered.length > 0 ? (
         <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">

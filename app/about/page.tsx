@@ -8,7 +8,6 @@ import {
   ExternalLink,
   ArrowRight,
 } from "lucide-react";
-import { resources, programs } from "@/lib/data";
 
 export const metadata = {
   title: "About | SANSguide",
@@ -126,23 +125,6 @@ export default function AboutPage() {
               );
             })}
           </ul>
-        </section>
-
-        <section className="rounded-xl border border-navy-100 bg-navy-50/50 p-6">
-          <div className="grid grid-cols-2 gap-6 text-center">
-            <div>
-              <p className="text-3xl font-bold text-navy-900">
-                {resources.length}
-              </p>
-              <p className="mt-1 text-sm text-navy-500">curated resources</p>
-            </div>
-            <div>
-              <p className="text-3xl font-bold text-navy-900">
-                {programs.length}
-              </p>
-              <p className="mt-1 text-sm text-navy-500">programs reviewed</p>
-            </div>
-          </div>
         </section>
 
         <section className="rounded-xl border border-teal-200 bg-teal-50/60 p-6 text-center">

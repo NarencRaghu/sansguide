@@ -4,7 +4,7 @@ import { FellowshipDirectory } from "@/components/FellowshipDirectory";
 export const metadata = {
   title: "Research Fellowships | SANSguide",
   description:
-    "Neurosurgery research fellowships and research-year opportunities, organized by institution.",
+    "Dedicated neurosurgery research-year and research-fellow opportunities for medical students, including gap-year positions.",
 };
 
 export default function ResearchFellowshipsPage() {
@@ -14,26 +14,22 @@ export default function ResearchFellowshipsPage() {
         <h1 className="text-3xl font-bold tracking-tight text-navy-900 sm:text-4xl">
           Research Fellowships
         </h1>
-        <p className="mt-3 text-navy-500">
-          Neurosurgery research-year and research-fellow opportunities,
-          organized by institution, with the eligibility details we were able
-          to confirm.
+        <p className="mt-3 text-navy-600">
+          Dedicated research-year and research-fellow positions in neurosurgery,
+          including gap-year fellowships for students who want protected time
+          for research before applying.
         </p>
       </header>
 
       <div className="mb-8 flex gap-3 rounded-xl border border-navy-100 bg-navy-50/50 p-4">
         <Info className="mt-0.5 h-5 w-5 shrink-0 text-teal-600" />
         <p className="text-sm leading-relaxed text-navy-600">
-          A program listed as{" "}
+          Looking for shorter summer research instead? Those are listed under{" "}
           <span className="font-medium text-navy-800">
-            &ldquo;no opportunity documented&rdquo;
+            Research Opportunities
           </span>{" "}
-          only means our search did not surface a specific medical-student
-          research fellowship. It does{" "}
-          <span className="font-medium text-navy-800">not</span> mean the
-          program has no research opportunities. Many departments offer
-          mentored research on request, so always contact the department to
-          confirm.
+          in the main directory. Always confirm current eligibility and
+          deadlines on each program&apos;s official page.
         </p>
       </div>
 

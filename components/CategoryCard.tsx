@@ -2,13 +2,7 @@ import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import type { CategoryMeta } from "@/lib/categories";
 
-export function CategoryCard({
-  category,
-  count,
-}: {
-  category: CategoryMeta;
-  count?: number;
-}) {
+export function CategoryCard({ category }: { category: CategoryMeta }) {
   const Icon = category.icon;
   return (
     <Link
@@ -19,13 +13,8 @@ export function CategoryCard({
         <Icon className="h-5.5 w-5.5" strokeWidth={1.75} />
       </span>
 
-      <h3 className="mt-4 flex items-center gap-2 text-base font-semibold text-navy-900">
+      <h3 className="mt-4 text-base font-semibold text-navy-900">
         {category.name}
-        {typeof count === "number" && count > 0 && (
-          <span className="rounded-full bg-navy-50 px-2 py-0.5 text-xs font-medium text-navy-500">
-            {count}
-          </span>
-        )}
       </h3>
 
       <p className="mt-2 flex-1 text-sm leading-relaxed text-navy-500">

@@ -5,7 +5,7 @@ import { CategoryCard } from "@/components/CategoryCard";
 import { ResourceCard } from "@/components/ResourceCard";
 import { HeroImage } from "@/components/HeroImage";
 import { CATEGORIES } from "@/lib/categories";
-import { resources, programs } from "@/lib/data";
+import { resources } from "@/lib/data";
 
 const SUGGEST_FORM = "https://forms.gle/32dttZyXCsv3eSUM6";
 
@@ -17,14 +17,6 @@ const FEATURED_NAMES = [
   "AAMC Visiting Student Learning Opportunities (VSLO)",
   "WINS Mentorship Program",
 ];
-
-function categoryCount(name: string): number {
-  if (name === "Research Fellowships")
-    return programs.filter((p) => p.hasFellowship).length;
-  if (name === "YouTube")
-    return resources.filter((r) => r.categories.includes("YouTube")).length;
-  return resources.filter((r) => r.categories.includes(name)).length;
-}
 
 export default function HomePage() {
   const featured = FEATURED_NAMES.map((n) =>
@@ -90,7 +82,7 @@ export default function HomePage() {
               Explore by Category
             </h2>
             <p className="mt-3 text-navy-600">
-              Nine focused collections to help you find exactly what you need,
+              Focused collections to help you find exactly what you need,
               whether you&apos;re looking for a mentor, a research year, or a way
               to get into the operating room.
             </p>
@@ -98,11 +90,7 @@ export default function HomePage() {
 
           <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {CATEGORIES.map((c) => (
-              <CategoryCard
-                key={c.slug}
-                category={c}
-                count={categoryCount(c.name)}
-              />
+              <CategoryCard key={c.slug} category={c} />
             ))}
           </div>
         </div>
@@ -124,7 +112,7 @@ export default function HomePage() {
             href="/resources"
             className="inline-flex items-center gap-1 text-sm font-medium text-teal-700 hover:text-teal-800"
           >
-            View all {resources.length} resources
+            View all resources
             <ArrowRight className="h-4 w-4" />
           </Link>
         </div>

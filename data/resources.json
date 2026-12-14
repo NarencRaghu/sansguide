@@ -68,7 +68,6 @@
     "access": "Participating home school and school authorization required. $15/elective in current season; $18 from February 2027. Host fees, travel and housing are additional",
     "organization": "Founder not listed; operator: AAMC",
     "categories": [
-      "Clinical Exposure",
       "Application & Match Guidance"
     ],
     "rawCategories": [
@@ -113,7 +112,6 @@
     "organization": "Founder not listed; organizer: AANS",
     "categories": [
       "Mentorship & Networking",
-      "Education",
       "Community"
     ],
     "rawCategories": [
@@ -258,9 +256,7 @@
     "access": "External visiting students welcome; contact department to arrange experience. Enrollment, onboarding, availability and any fees need confirmation",
     "organization": "Founder not listed; provider: Allegheny Health Network",
     "categories": [
-      "Mentorship & Networking",
-      "Research Opportunities",
-      "Clinical Exposure"
+      "Research Opportunities"
     ],
     "rawCategories": [
       "Clinical exposure; Research opportunities; Mentorship and networking"
@@ -293,28 +289,6 @@
     ]
   },
   {
-    "id": "r100",
-    "name": "ASSFN AMPLify",
-    "description": "Funded program for medical students and residents who are interested in functional/stereotactic neurosurgery. The program provides mentorship, coursework, and a 3-month visiting fellowship at a mentor institution.",
-    "url": "https://assfn.org/about-assfn/newsletters/fall-2026/amplify-your-future-apply-to-assfn-functional-neurosurgery-mentorship-program/",
-    "access": "Must be a medical student or resident in North America in good standing. There is an application that includes a cover letter, CV, letter of support from mentor, AMPLify proposal, and itemized budget.",
-    "organization": "ASSFN",
-    "categories": [
-      "Mentorship & Networking",
-      "Clinical Exposure"
-    ],
-    "rawCategories": [
-      "Mentorship, clinical exposure"
-    ],
-    "noHomeStatus": "encouraged",
-    "sources": [
-      "Twitter"
-    ],
-    "postLinks": [
-      "https://x.com/ASSFNeurosurg/status/2089699081291731090?s=20"
-    ]
-  },
-  {
     "id": "r082",
     "name": "ASSFN AMPLify Program",
     "description": "Funded program for medical students and residents who are interested in functional/stereotactic neurosurgery. The program provides mentorship, coursework, and a 3-month visiting fellowship at a mentor institution.",
@@ -323,7 +297,7 @@
     "organization": "ASSFN",
     "categories": [
       "Mentorship & Networking",
-      "Clinical Exposure"
+      "Research Opportunities"
     ],
     "rawCategories": [
       "Mentorship, clinical exposure"
@@ -356,25 +330,6 @@
     "postLinks": []
   },
   {
-    "id": "r043",
-    "name": "Baylor Neurosurgery Visiting Subinternship",
-    "description": "Four-week clinical elective with the neurosurgery team for visiting fourth-year students",
-    "url": "https://www.bcm.edu/departments/neurosurgery/education/medical-student-program",
-    "access": "Fourth-year student in good standing at a US medical school; apply through VSLO and contact the department; fees, travel and housing costs need checking",
-    "organization": "Founder not listed; provider: Baylor College of Medicine",
-    "categories": [
-      "Clinical Exposure"
-    ],
-    "rawCategories": [
-      "Clinical exposure"
-    ],
-    "noHomeStatus": "no",
-    "sources": [
-      "Google"
-    ],
-    "postLinks": []
-  },
-  {
     "id": "r015",
     "name": "BEYOND",
     "description": "Free course exploring neurosurgery and the specialties it works with, offered online and in person",
@@ -383,7 +338,6 @@
     "organization": "Sonia Ajmera and Visish Srinivasan, co-founders",
     "categories": [
       "Mentorship & Networking",
-      "Clinical Exposure",
       "Education"
     ],
     "rawCategories": [
@@ -422,7 +376,6 @@
     "access": "Inquiry/application to join a team; project-specific selection.",
     "organization": "Ryan E. Radwanski, founder/CEO of parent organization",
     "categories": [
-      "Mentorship & Networking",
       "Research Opportunities"
     ],
     "rawCategories": [
@@ -478,39 +431,14 @@
     ]
   },
   {
-    "id": "r089",
-    "name": "Brown Neurosurgery Sub-Internship",
-    "description": "Four week neurosurgery sub-internship",
-    "url": "https://records.med.brown.edu/visiting-student-program-overview",
-    "access": "Open to fourth year U.S. mediccal students who are in good standing. Students should apply via the VSLO application.",
-    "organization": "Brown Medical School Neurosurgery department.",
-    "categories": [
-      "Clinical Exposure",
-      "Education"
-    ],
-    "rawCategories": [
-      "Sub-internship: education/clinical exposure"
-    ],
-    "noHomeStatus": "no",
-    "sources": [
-      "Instagram"
-    ],
-    "postLinks": [
-      "https://www.instagram.com/p/C5qldMGul1s/?utm_source=ig_web_copy_link&srtk=MzRlODBiNWFlZA=="
-    ]
-  },
-  {
     "id": "r002",
     "name": "Cincinnati Neurosurgery Gap Year Scholars Program",
     "description": "Year long program between M3/OSMS3 and M4/OMS4 years offered to two medical students commited to neurosrugery.The program offers clinical exposure, research opportunities, and mentorship. Students receive $50,000 in funding and research-related expenses are covered",
-    "url": "https://www.cincinnatichildrens.org/education/clinical/student-grad/neurosurgery",
+    "url": "https://med.uc.edu/depart/neurosurgery/research/research-opportunities",
     "access": "MD/DO students without a home neurosurgery residency; competitive application. $50,000 participant funding. Lab covers research expenses",
     "organization": "Founder not listed; Joint hosts: Cincinnati Children's and University of Cincinnati. Director: Francesco Mangano",
     "categories": [
-      "Mentorship & Networking",
-      "Research Opportunities",
-      "Clinical Exposure",
-      "Application & Match Guidance",
+      "Research Fellowships",
       "Without a Home Program"
     ],
     "rawCategories": [
@@ -571,6 +499,23 @@
     ]
   },
   {
+    "id": "r201",
+    "name": "CNS Neurosurgery Survival Guide App",
+    "description": "A quick-reference app for students and new residents covering high-yield neuroanatomy, functional neurosurgery, and neuroimaging.",
+    "url": "https://www.cns.org/mobile-apps/neurosurgery-survival-guide-app",
+    "access": "",
+    "organization": "Congress of Neurological Surgeons",
+    "categories": [
+      "Education"
+    ],
+    "rawCategories": [
+      "Education"
+    ],
+    "noHomeStatus": "unknown",
+    "sources": [],
+    "postLinks": []
+  },
+  {
     "id": "r105",
     "name": "CNS/WINS Medical Student Social",
     "description": "In-person social held at the annual CNS meeting. Allows students to meet other students, attendings, and residents in the field and network.",
@@ -599,8 +544,7 @@
     "access": "Graduate of LCME accredited medical school and application that involves a CV, letter of interest, passed USLME/COMLEX, 3 letters of recommendation, and transcript",
     "organization": "University of Arizona Neurosurgery",
     "categories": [
-      "Mentorship & Networking",
-      "Clinical Exposure"
+      "Research Fellowships"
     ],
     "rawCategories": [
       "Clinical Exposure, networking, and neurosurgery"
@@ -663,9 +607,7 @@
     "categories": [
       "Mentorship & Networking",
       "Research Opportunities",
-      "Clinical Exposure",
-      "Without a Home Program",
-      "Education"
+      "Without a Home Program"
     ],
     "rawCategories": [
       "Research opportunities; Mentorship and networking; Clinical exposure",
@@ -710,9 +652,7 @@
     "url": "https://neurosurgery.medicine.uiowa.edu/education/medical-student-education-0/visiting-medical-student-education",
     "access": "Completed third year at an LCME-accredited institution outside Iowa. DO students explicitly ineligible. Competitive award; amount not stated",
     "organization": "Founder not listed; provider: University of Iowa Department of Neurosurgery",
-    "categories": [
-      "Clinical Exposure"
-    ],
+    "categories": [],
     "rawCategories": [
       "Clinical exposure"
     ],
@@ -723,22 +663,20 @@
     "postLinks": []
   },
   {
-    "id": "r032",
-    "name": "Johns Hopkins Neurosurgery Electives",
-    "description": "Information and applications for visiting neurosurgery subinternships and clinical electives",
-    "url": "https://www.hopkinsmedicine.org/neurology-neurosurgery/education/neurosurgery-electives",
-    "access": "US medical students entering neurosurgery match; preliminary application with CV, recommendation and preferred dates. Preliminary application is free; total rotation costs not stated",
-    "organization": "Founder not listed; provider: Johns Hopkins Department of Neurosurgery",
+    "id": "r205",
+    "name": "Journal of Neurosurgery: Neurosurgical Focus Videos",
+    "description": "Operative and educational neurosurgery videos published on the AANS Neurosurgery YouTube channel.",
+    "url": "https://www.youtube.com/@AANSNeurosurgery",
+    "access": "",
+    "organization": "American Association of Neurological Surgeons",
     "categories": [
-      "Clinical Exposure"
+      "Education"
     ],
     "rawCategories": [
-      "Clinical exposure"
+      "Education"
     ],
-    "noHomeStatus": "no",
-    "sources": [
-      "Google"
-    ],
+    "noHomeStatus": "unknown",
+    "sources": [],
     "postLinks": []
   },
   {
@@ -749,8 +687,7 @@
     "access": "Open latino individuals in medical school who are pursuing neurosurgery. There is no standard application.",
     "organization": "Sanjeev Herr, MD, MS/ Latinos in Neurosurgery",
     "categories": [
-      "Mentorship & Networking",
-      "Research Opportunities"
+      "Mentorship & Networking"
     ],
     "rawCategories": [
       "Research, mentorship, networking",
@@ -764,27 +701,6 @@
     "postLinks": [
       "https://www.instagram.com/p/DPFn0KlEYgq/?utm_source=ig_web_copy_link&psln=NTc4MTIwNjQ2YQ==",
       "https://x.com/LatinxNSGY/status/1971765526042161403?a=dy3s-iN9cgjF1nnpp9E&s=20"
-    ]
-  },
-  {
-    "id": "r101",
-    "name": "Loyola Neurosurgery Sub-Internship Rotation",
-    "description": "Fourth year medical student neurosurgery rotation.",
-    "url": "https://www.luc.edu/stritch/neurosurgery/education/subinternship/",
-    "access": "Must be a fourth year medical student in good academic standing, have completed all third year core clerkships, passed USLME Step 1, health documentation, and application through VSLO",
-    "organization": "Loyola Stritch School of Medicine Neurological Surgery",
-    "categories": [
-      "Clinical Exposure"
-    ],
-    "rawCategories": [
-      "Sub-internship, clinical exposure"
-    ],
-    "noHomeStatus": "no",
-    "sources": [
-      "Twitter"
-    ],
-    "postLinks": [
-      "https://x.com/LUNeurosurgery/status/2035422032230318136?s=20"
     ]
   },
   {
@@ -807,31 +723,10 @@
     "postLinks": []
   },
   {
-    "id": "r103",
-    "name": "Maryland Neurosurgery Bagley Research Fellowship",
-    "description": "This is a one-year long, paid, and mentored research position open to medical students and masters students. Peer-reviewed publications are expected and there is guidance along the way. There is also an opportunity to observe clinical outcomes and work directly with residents and attending surgeons",
-    "url": "https://www.umms.org/ummc/pros/education-training/programs/neurosurgery/medical-students",
-    "access": "A formal application opens yearly. Students should apply through the University of Maryland Baltimore Job portal. Application must include a CV, letter of intent, medical school trasncript, two letters of recommendation, and USMLE score reports.",
-    "organization": "UMD Neurosurger/ Dr. Charles Bagley",
-    "categories": [
-      "Research Opportunities"
-    ],
-    "rawCategories": [
-      "Research"
-    ],
-    "noHomeStatus": "no",
-    "sources": [
-      "Twitter"
-    ],
-    "postLinks": [
-      "https://x.com/UMDNeurosurgery/status/1759264379218915664?a=2eMPAIXntlUaT6gDf8c&s=20"
-    ]
-  },
-  {
     "id": "r096",
     "name": "MedSchool Mentor webinar series",
     "description": "Virtual webinars that feature a variety of topics and speakers in neurosurgery. There are new events posted on the account's page as they come up, and previous recordings are available on their YouTube page",
-    "url": "",
+    "url": "https://www.youtube.com/@Med_School_Mentor/videos",
     "access": "Sign up form opens one week prior to the event",
     "organization": "Min J Kim",
     "categories": [
@@ -868,28 +763,6 @@
     ],
     "postLinks": [
       "https://www.reddit.com/r/medicalschool/comments/1ih645w/"
-    ]
-  },
-  {
-    "id": "r083",
-    "name": "MGB Neurosurgery Sub-Internship",
-    "description": "Sub-Internship",
-    "url": "https://www.jotform.com/form/240054864823154",
-    "access": "Open to medical students pursuing neurosurgery. Formal application that is available as a QR code in the post.",
-    "organization": "Mass General Brigham Neurosurgery",
-    "categories": [
-      "Clinical Exposure",
-      "Education"
-    ],
-    "rawCategories": [
-      "Sub-internship: education/clinical exposure"
-    ],
-    "noHomeStatus": "no",
-    "sources": [
-      "Instagram"
-    ],
-    "postLinks": [
-      "https://www.instagram.com/p/DUJHERmkenV/?utm_source=ig_web_copy_link&mdxt=NTc4MTIwNjQ2YQ=="
     ]
   },
   {
@@ -967,8 +840,7 @@
     "access": "There is an application that requires statement of purpose, project proposal, CV, one support letter, two reccomendation letters, in good standing.",
     "organization": "Mission:Brain",
     "categories": [
-      "Research Opportunities",
-      "Application & Match Guidance"
+      "Research Opportunities"
     ],
     "rawCategories": [
       "Scholarship, research"
@@ -988,11 +860,7 @@
     "url": "https://www.missionbrain.org/scholarships-folder/scholarships",
     "access": "Competitive scholarship-specific eligibility. Some awards are for residents or junior surgeons and do not qualify for this review",
     "organization": "Individual scholarship founders not stated. Organizer: mission:BRAIN",
-    "categories": [
-      "Mentorship & Networking",
-      "Clinical Exposure",
-      "Education"
-    ],
+    "categories": [],
     "rawCategories": [
       "Education; Clinical exposure; Mentorship and networking"
     ],
@@ -1001,28 +869,6 @@
       "Google"
     ],
     "postLinks": []
-  },
-  {
-    "id": "r080",
-    "name": "Mount-Sinai Neurosurgery Sub-Internships",
-    "description": "Fourth year medical student neurosurgery rotation",
-    "url": "https://icahn.mssm.edu/education/residencies-fellowships/list/msh-neurosurgery/medical-students",
-    "access": "Email CV and if application progresses after there is VSLO/VSAS application.",
-    "organization": "Icahn School of Medicine at Mount Sinai Neurosurgery",
-    "categories": [
-      "Clinical Exposure",
-      "Education"
-    ],
-    "rawCategories": [
-      "Sub-internship: education/clinical exposure"
-    ],
-    "noHomeStatus": "no",
-    "sources": [
-      "Instagram"
-    ],
-    "postLinks": [
-      "https://www.instagram.com/p/DW6jz0MjnRr/?utm_source=ig_web_copy_link&dlrf=NTc4MTIwNjQ2YQ=="
-    ]
   },
   {
     "id": "r054",
@@ -1053,7 +899,6 @@
     "access": "Primarily between M1 and M2; selection and host placement required. Calgary participation has Canadian eligibility restrictions.",
     "organization": "Founder not listed; sponsor: participating neurosurgery departments",
     "categories": [
-      "Mentorship & Networking",
       "Research Opportunities"
     ],
     "rawCategories": [
@@ -1110,32 +955,6 @@
     "postLinks": [
       "https://www.instagram.com/p/DeKKwIzESuP/?utm_source=ig_web_copy_link&cplk=MzRlODBiNWFlZA==&srtk=MzRlODBiNWFlZA==",
       "https://x.com/TheJNS/status/1897808217188491485?s=20"
-    ]
-  },
-  {
-    "id": "r075",
-    "name": "Neurosurgery Education and Research Virtual Experience Group (NERVE)",
-    "description": "National, virtual program offering research, education, and mentorship.",
-    "url": "https://brainandspinegroup.org/mentorship-program/neurosurgery-education-research-virtual-experience-nerve//",
-    "access": "Mostly for first through third year medical students interested in neurosurgery without a home program. Online application and virtual interview.",
-    "organization": "Brain and Spine group",
-    "categories": [
-      "Mentorship & Networking",
-      "Research Opportunities",
-      "Education",
-      "Without a Home Program"
-    ],
-    "rawCategories": [
-      "Education, mentorship, and research"
-    ],
-    "noHomeStatus": "yes",
-    "sources": [
-      "Instagram",
-      "Twitter"
-    ],
-    "postLinks": [
-      "https://www.instagram.com/p/DIbod7uxSKO/?utm_source=ig_web_copy_link&vrfl=NTc4MTIwNjQ2YQ==",
-      "https://x.com/NERVE_research/status/1790085689817678070?s=20"
     ]
   },
   {
@@ -1370,8 +1189,7 @@
     "access": "External students explicitly mentioned for sub-Is and research. VSLO for sub-I; health/training requirements for research. Costs and external mentorship eligibility need confirmation",
     "organization": "Founder not listed; provider: NYU Langone Department of Neurosurgery",
     "categories": [
-      "Research Opportunities",
-      "Clinical Exposure"
+      "Research Opportunities"
     ],
     "rawCategories": [
       "Clinical exposure; Research opportunities"
@@ -1402,6 +1220,23 @@
     "postLinks": []
   },
   {
+    "id": "r203",
+    "name": "Pitt Neurosurgery Infographics Resource Guide",
+    "description": "Free visual summaries of neurosurgical topics made by University of Pittsburgh faculty.",
+    "url": "https://www.scoli.org/neurosurgery-infographics",
+    "access": "",
+    "organization": "University of Pittsburgh",
+    "categories": [
+      "Education"
+    ],
+    "rawCategories": [
+      "Education"
+    ],
+    "noHomeStatus": "unknown",
+    "sources": [],
+    "postLinks": []
+  },
+  {
     "id": "r099",
     "name": "Pitt Neurosurgery Medical Student Summer Research Scholarship",
     "description": "9 week neurosurgery research program coordinated across multiple institutions for medical students to partake in before residency",
@@ -1409,9 +1244,7 @@
     "access": "Mostly for first and second year medical students without access to neurosurgery resesarch/exposure. Involves an application and virtual interview.",
     "organization": "multi-institutional program",
     "categories": [
-      "Mentorship & Networking",
       "Research Opportunities",
-      "Clinical Exposure",
       "Without a Home Program"
     ],
     "rawCategories": [
@@ -1433,7 +1266,7 @@
     "access": "MD required. Apply by email to Meredith.L.Hamilton@uth.tmc.edu",
     "organization": "UT Health Houston Neurosrugery Departmetn",
     "categories": [
-      "Clinical Exposure"
+      "Research Fellowships"
     ],
     "rawCategories": [
       "Clinical exposure and netowrking"
@@ -1537,7 +1370,7 @@
     "access": "Years 1–3 at accredited US/Canadian schools; existing Rochester neurosurgery relationship and productive research record. Up to $30,000",
     "organization": "Founder not listed; University of Rochester; director Melissa LoPresti",
     "categories": [
-      "Research Opportunities"
+      "Research Fellowships"
     ],
     "rawCategories": [
       "Research opportunities"
@@ -1589,6 +1422,23 @@
     "postLinks": []
   },
   {
+    "id": "r204",
+    "name": "SNS “Essential Neurosurgery for Medical Students”",
+    "description": "A student-level textbook supplement from the Society of Neurological Surgeons.",
+    "url": "https://www.societyns.org/essential-neurosurgery-book",
+    "access": "",
+    "organization": "Society of Neurological Surgeons",
+    "categories": [
+      "Education"
+    ],
+    "rawCategories": [
+      "Education"
+    ],
+    "noHomeStatus": "unknown",
+    "sources": [],
+    "postLinks": []
+  },
+  {
     "id": "r104",
     "name": "Student National Medical Association (SNMA) Neurosurgery Interest Group",
     "description": "National neurosurgery interest groups that offers mentorship, networking, and educational opportunities for medical students and pre-medical students interested in pursuing neurosurgery.",
@@ -1596,8 +1446,7 @@
     "access": "No formal application or restricted access. Students are encouraged to email neuro@snma.org to request access to the GroupMe.",
     "organization": "SNMA",
     "categories": [
-      "Mentorship & Networking",
-      "Education"
+      "Mentorship & Networking"
     ],
     "rawCategories": [
       "Mentorship, networking, education"
@@ -1689,25 +1538,6 @@
     "postLinks": [
       "https://www.reddit.com/r/Neurosurgery/comments/108am4y/"
     ]
-  },
-  {
-    "id": "r013",
-    "name": "The Neurosurgical Atlas — free-content component",
-    "description": "Surgical videos and learning materials, with some free content and a paid subscription for the full library",
-    "url": "https://www.neurosurgicalatlas.com/",
-    "access": "Free registration advertised; full library is subscription-based. Confirm which student-relevant materials remain freely accessible",
-    "organization": "Aaron Cohen-Gadol, founder",
-    "categories": [
-      "Education"
-    ],
-    "rawCategories": [
-      "Education"
-    ],
-    "noHomeStatus": "no",
-    "sources": [
-      "Google"
-    ],
-    "postLinks": []
   },
   {
     "id": "r012",
@@ -1835,15 +1665,30 @@
     ]
   },
   {
+    "id": "r207",
+    "name": "UC Davis Medical Student Summer Research Scholarship in Neurosurgery",
+    "description": "Nine-week, full-time neurosurgery research scholarship with mentorship, research, shadowing, and department education. UC Davis is one of the participating sites.",
+    "url": "https://health.ucdavis.edu/neurological-surgery/academic-programs/residency/",
+    "access": "Medical students entering their second year with a strong interest in neurosurgery and limited access to neurosurgical mentorship; in person, 40 hours per week.",
+    "organization": "University of California, Davis",
+    "categories": [
+      "Research Opportunities"
+    ],
+    "rawCategories": [
+      "Research"
+    ],
+    "noHomeStatus": "unknown",
+    "sources": [],
+    "postLinks": []
+  },
+  {
     "id": "r031",
     "name": "UCLA Neurosurgery Scholarship",
     "description": "Reimbursement supporting elective application and travel expenses for visiting students",
     "url": "https://www.uclahealth.org/departments/neurosurgery/education/clerkships-sub-internships/neurosurgery-scholarship",
     "access": "Upcoming fourth-year students at accredited US medical schools, VSLO eligibility and essay; up to $3,000 reimbursement. Apply at least 60 days before rotation",
     "organization": "Founder not listed; provider: UCLA Department of Neurosurgery",
-    "categories": [
-      "Clinical Exposure"
-    ],
+    "categories": [],
     "rawCategories": [
       "Clinical exposure"
     ],
@@ -1854,6 +1699,23 @@
     "postLinks": []
   },
   {
+    "id": "r200",
+    "name": "University of Cincinnati M3 Research Fellowship",
+    "description": "",
+    "url": "https://med.uc.edu/depart/neurosurgery/research/research-opportunities",
+    "access": "",
+    "organization": "University of Cincinnati",
+    "categories": [
+      "Research Opportunities"
+    ],
+    "rawCategories": [
+      "Research"
+    ],
+    "noHomeStatus": "unknown",
+    "sources": [],
+    "postLinks": []
+  },
+  {
     "id": "r073",
     "name": "University of Minnesota Medical Student Summer Research Scholarship in Neurosurgery",
     "description": "9 week neurosurgery research program coordinated across multiple institutions for medical students to partake in before residency.",
@@ -1861,9 +1723,7 @@
     "access": "Mostly for first and second year medical students without access to neurosurgery resesarch/exposure. Involves an application and virtual interview.",
     "organization": "Multi-institutional program",
     "categories": [
-      "Mentorship & Networking",
       "Research Opportunities",
-      "Clinical Exposure",
       "Without a Home Program"
     ],
     "rawCategories": [
@@ -1876,25 +1736,6 @@
     "postLinks": [
       "https://www.instagram.com/p/DUqq3GqEZLM/?utm_source=ig_web_copy_link&vrfl=MzRlODBiNWFlZA==&srtk=MzRlODBiNWFlZA=="
     ]
-  },
-  {
-    "id": "r033",
-    "name": "University of Washington Neurosurgery Sub-I",
-    "description": "Four-week visiting rotation across adult and pediatric neurosurgery services",
-    "url": "https://neurosurgery.uw.edu/node/145",
-    "access": "Visiting students apply via VSLO; host selection and school requirements apply. Application, travel and housing costs require confirmation",
-    "organization": "Founder not listed; provider: University of Washington",
-    "categories": [
-      "Clinical Exposure"
-    ],
-    "rawCategories": [
-      "Clinical exposure"
-    ],
-    "noHomeStatus": "no",
-    "sources": [
-      "Google"
-    ],
-    "postLinks": []
   },
   {
     "id": "r046",
@@ -1925,8 +1766,7 @@
     "access": "Must be a first, second, or third year medical student at an accredited medical school in the U.S. or Canada. Students should have an established relationship with the neurosurgery department at URMC. Students encouraged to email Rusyniak_Fellowship@URMC.Rochester.edu for more information. There is an application that requires a personal statement, resesarch proposal, letter from mentor, and letter outside of mentorship paring.",
     "organization": "University of Rochester Neurosurgery department.",
     "categories": [
-      "Education",
-      "Research Opportunities"
+      "Research Fellowships"
     ],
     "rawCategories": [
       "Resesarch",
@@ -1950,8 +1790,7 @@
     "access": "Free public list. Linked MedOne access uses USF authentication and is not independently open",
     "organization": "Founder not listed; publisher: USF Department of Neurosurgery",
     "categories": [
-      "Education",
-      "Application & Match Guidance"
+      "Education"
     ],
     "rawCategories": [
       "Education; Application and match guidance"
@@ -1963,6 +1802,23 @@
     "postLinks": []
   },
   {
+    "id": "r202",
+    "name": "UW Neurosurgery Clerkship Student Page",
+    "description": "Online neuroscience resources curated for medical students on the University of Washington neurosurgery clerkship.",
+    "url": "https://sites.uw.edu/nsclerk/online-neuroscience-resources/",
+    "access": "",
+    "organization": "University of Washington",
+    "categories": [
+      "Education"
+    ],
+    "rawCategories": [
+      "Education"
+    ],
+    "noHomeStatus": "unknown",
+    "sources": [],
+    "postLinks": []
+  },
+  {
     "id": "r093",
     "name": "UWIN Scholarship ( Under represented women in neurosurgery",
     "description": "Scholarship opportunity to support underrepresented women who are interested in pursuing neurosurgery.",
@@ -1970,8 +1826,7 @@
     "access": "Open to medical students and residents. There is a google form application to fill out that is linked in the post.",
     "organization": "Underrepresented Women in Neurosurgery",
     "categories": [
-      "Mentorship & Networking",
-      "Education"
+      "Mentorship & Networking"
     ],
     "rawCategories": [
       "Mentorship, education, networking"
@@ -2045,6 +1900,23 @@
     "postLinks": []
   },
   {
+    "id": "r206",
+    "name": "William E. Hunt Summer Scholars Program",
+    "description": "A nine-week summer program for first-year medical students interested in neurosurgery. Scholars develop a research project, participate in rounds and operations, attend conferences, and present their work at departmental grand rounds.",
+    "url": "https://medicine.osu.edu/departments/neurosurgery",
+    "access": "First-year medical students interested in neurosurgery. Email a CV and research proposal to the program.",
+    "organization": "Ohio State University",
+    "categories": [
+      "Research Opportunities"
+    ],
+    "rawCategories": [
+      "Research"
+    ],
+    "noHomeStatus": "unknown",
+    "sources": [],
+    "postLinks": []
+  },
+  {
     "id": "r009",
     "name": "WINS Medical Student Committee",
     "description": "Student events, research, leadership and community activities within Women in Neurosurgery",
@@ -2053,7 +1925,6 @@
     "organization": "Founder not listed; organizer: WINS",
     "categories": [
       "Mentorship & Networking",
-      "Research Opportunities",
       "Community"
     ],
     "rawCategories": [
@@ -2105,29 +1976,6 @@
       "Google"
     ],
     "postLinks": []
-  },
-  {
-    "id": "r097",
-    "name": "WINS Neurogenesis Leadership Program",
-    "description": "A 3-month peer-led journey in leadership, neurosurgical exposure, and hands-on skills.",
-    "url": "https://neurosurgerywins.org/event/neurogenesis-leadership-program/",
-    "access": "Must be a medical student without a home program/access to neurosurgery exposure. Application required and is usually in the format of a google form",
-    "organization": "Comittee of WINS",
-    "categories": [
-      "Mentorship & Networking",
-      "Clinical Exposure",
-      "Without a Home Program"
-    ],
-    "rawCategories": [
-      "Mentorship, leadership, clinical exposure"
-    ],
-    "noHomeStatus": "yes",
-    "sources": [
-      "Twitter"
-    ],
-    "postLinks": [
-      "https://x.com/WomenInNSGY/status/1988072296071025114?s=20"
-    ]
   },
   {
     "id": "r095",
@@ -2205,7 +2053,6 @@
     "organization": "Comittee of WINS",
     "categories": [
       "Mentorship & Networking",
-      "Clinical Exposure",
       "Without a Home Program"
     ],
     "rawCategories": [
@@ -2218,24 +2065,5 @@
     "postLinks": [
       "https://www.instagram.com/p/DQ5FitfEsDT/?utm_source=ig_web_copy_link&srtk=MzRlODBiNWFlZA=="
     ]
-  },
-  {
-    "id": "r044",
-    "name": "Yale Neurosurgery Visiting Subinternship",
-    "description": "Four weeks on the neurosurgery service with supervised clinical work and academic conferences",
-    "url": "https://medicine.yale.edu/md-program/curriculum/advancedtraining/clinicalelectives/electivecataloglisting/neurosurgery/",
-    "access": "Visiting students accepted; catalog lists years 3–5; external application route linked; school approval and current eligibility, fees, housing and travel need checking",
-    "organization": "Founder not listed; provider: Yale School of Medicine",
-    "categories": [
-      "Clinical Exposure"
-    ],
-    "rawCategories": [
-      "Clinical exposure"
-    ],
-    "noHomeStatus": "no",
-    "sources": [
-      "Google"
-    ],
-    "postLinks": []
   }
 ]

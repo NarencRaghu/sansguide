@@ -1,7 +1,6 @@
 import {
   Users,
   FlaskConical,
-  Stethoscope,
   BookOpen,
   ClipboardCheck,
   MessageSquare,
@@ -36,14 +35,6 @@ export const CATEGORIES: CategoryMeta[] = [
       "Research programs, summer research, and other research experiences.",
     icon: FlaskConical,
     href: "/resources?category=Research+Opportunities",
-  },
-  {
-    slug: "clinical-exposure",
-    name: "Clinical Exposure",
-    description:
-      "Shadowing, away rotations, sub-internships, and virtual experiences.",
-    icon: Stethoscope,
-    href: "/resources?category=Clinical+Exposure",
   },
   {
     slug: "education",
@@ -97,7 +88,7 @@ export const CATEGORIES: CategoryMeta[] = [
 export const DIRECTORY_CATEGORIES = [
   "Mentorship & Networking",
   "Research Opportunities",
-  "Clinical Exposure",
+  "Research Fellowships",
   "Education",
   "Application & Match Guidance",
   "Community",
