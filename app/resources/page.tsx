@@ -2,7 +2,7 @@ import { Suspense } from "react";
 import { ResourceDirectory } from "@/components/ResourceDirectory";
 
 export const metadata = {
-  title: "Explore Resources | SANSguide",
+  title: "Explore Resources | SAN Guide",
   description:
     "Search and filter the full directory of neurosurgery resources for medical students.",
 };

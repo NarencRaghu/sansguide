@@ -13,7 +13,7 @@ import { resources } from "@/lib/data";
 import type { Resource } from "@/lib/types";
 
 export const metadata = {
-  title: "Without a Home Program | SANSguide",
+  title: "Without a Home Program | SAN Guide",
   description:
     "Resources for medical students without a home neurosurgery residency program: mentorship, research, applications, and connections.",
 };

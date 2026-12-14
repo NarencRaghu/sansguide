@@ -31,11 +31,11 @@ export default function HomePage() {
         <div className="relative mx-auto max-w-7xl px-4 py-24 sm:px-6 lg:px-8 lg:py-32">
           <div className="max-w-2xl">
             <h1 className="text-balance text-4xl font-bold tracking-tight text-white drop-shadow-sm sm:text-5xl">
-              Welcome to SANSguide
+              Welcome to SAN Guide
             </h1>
             <div className="mt-5 max-w-xl space-y-4 text-pretty leading-relaxed text-navy-50/90">
               <p>
-                SANSguide was created by a group of medical students at Rosalind
+                SAN Guide was created by a group of medical students at Rosalind
                 Franklin University of Medicine and Science and the University
                 of Illinois Chicago. We wanted to make neurosurgery resources
                 easier to find, so we gathered them all in one place.

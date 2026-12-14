@@ -3,7 +3,7 @@ import { conferenceTiers } from "@/lib/data";
 import type { Conference } from "@/lib/types";
 
 export const metadata = {
-  title: "Conferences | SANSguide",
+  title: "Conferences | SAN Guide",
   description:
     "Neurosurgery conferences where medical students can present research posters and oral presentations, organized by tier.",
 };

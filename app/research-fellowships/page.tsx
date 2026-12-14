@@ -2,7 +2,7 @@ import { Info } from "lucide-react";
 import { FellowshipDirectory } from "@/components/FellowshipDirectory";
 
 export const metadata = {
-  title: "Research Fellow Positions | SANSguide",
+  title: "Research Fellow Positions | SAN Guide",
   description:
     "Dedicated neurosurgery research-year and research-fellow opportunities for medical students, including gap-year positions.",
 };

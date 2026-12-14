@@ -10,9 +10,9 @@ import {
 } from "lucide-react";
 
 export const metadata = {
-  title: "About | SANSguide",
+  title: "About | SAN Guide",
   description:
-    "About SANSguide (Student Access to NeuroSurgery): what it is, why it was created, and how resources were collected.",
+    "About SAN Guide (Student Access to NeuroSurgery): what it is, why it was created, and how resources were collected.",
 };
 
 const SUGGEST_FORM = "https://forms.gle/32dttZyXCsv3eSUM6";
@@ -30,7 +30,7 @@ export default function AboutPage() {
     <div className="mx-auto max-w-3xl px-4 py-14 sm:px-6 lg:px-8">
       <header className="mb-12">
         <h1 className="text-3xl font-bold tracking-tight text-navy-900 sm:text-4xl">
-          About SANSguide
+          About SAN Guide
         </h1>
         <p className="mt-3 text-lg text-navy-500">
           Student Access to NeuroSurgery
@@ -40,7 +40,7 @@ export default function AboutPage() {
       <div className="space-y-10">
         <section>
           <p className="leading-relaxed text-navy-600">
-            SANSguide is a free, student-made collection of neurosurgery
+            SAN Guide is a free, student-made collection of neurosurgery
             resources for medical students. It was created by medical students
             at Rosalind Franklin University of Medicine and Science and the
             University of Illinois Chicago, and it brings together the resources
@@ -68,7 +68,7 @@ export default function AboutPage() {
             program, including some of us who created this guide. Without
             residents, faculty, or a department down the hall, it can be hard to
             know where to start. Students end up searching through scattered
-            websites, social media posts, and word of mouth. We made SANSguide
+            websites, social media posts, and word of mouth. We made SAN Guide
             so that no student has to start from scratch just because of where
             they go to school.
           </p>
@@ -158,7 +158,7 @@ export default function AboutPage() {
 
         <section>
           <p className="text-sm leading-relaxed text-navy-400">
-            Disclaimer: SANSguide is a student-made academic project. Listings
+            Disclaimer: SAN Guide is a student-made academic project. Listings
             are provided for informational purposes only and do not constitute
             endorsements. Details change frequently, so always confirm
             eligibility, deadlines, and current information on each

@@ -11,7 +11,7 @@ const jakarta = Plus_Jakarta_Sans({
 });
 
 export const metadata: Metadata = {
-  title: "SANSguide | Student Access to NeuroSurgery",
+  title: "SAN Guide | Student Access to NeuroSurgery",
   description:
     "A free, student-made collection of neurosurgery resources for medical students: mentorship, research, clinical exposure, education, and application guidance.",
 };

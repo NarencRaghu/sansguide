@@ -1,4 +1,4 @@
-# SANSguide — Student Access to NeuroSurgery
+# SAN Guide — Student Access to NeuroSurgery
 
 A free, publicly accessible directory of neurosurgery resources for medical
 students: mentorship, research, clinical exposure, education, and application

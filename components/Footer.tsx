@@ -11,7 +11,7 @@ export function Footer() {
           <div>
             <Link href="/" className="flex flex-col leading-none">
               <span className="text-xl font-bold tracking-tight text-navy-800">
-                SANSguide
+                SAN Guide
               </span>
               <span className="mt-1 text-[11px] font-medium uppercase tracking-wider text-teal-700">
                 Student Access to NeuroSurgery
@@ -73,7 +73,7 @@ export function Footer() {
               Disclaimer
             </h3>
             <p className="mt-3 text-sm leading-relaxed text-navy-500">
-              SANSguide is a student-made academic project. Listings are
+              SAN Guide is a student-made academic project. Listings are
               provided for informational purposes only and are not
               endorsements. Always confirm eligibility, deadlines, and current
               details on each resource&apos;s official website.
@@ -82,7 +82,7 @@ export function Footer() {
         </div>
 
         <div className="mt-10 border-t border-navy-100 pt-6 text-xs text-navy-400">
-          © {new Date().getFullYear()} SANSguide · Student Access to
+          © {new Date().getFullYear()} SAN Guide · Student Access to
           NeuroSurgery
         </div>
       </div>

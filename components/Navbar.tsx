@@ -26,7 +26,7 @@ export function Navbar() {
           onClick={() => setOpen(false)}
         >
           <span className="text-xl font-bold tracking-tight text-navy-800">
-            SANSguide
+            SAN Guide
           </span>
           <span className="mt-0.5 text-[11px] font-medium uppercase tracking-wider text-teal-700">
             Student Access to NeuroSurgery
