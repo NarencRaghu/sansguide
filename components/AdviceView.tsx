@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import Image from "next/image";
+import Link from "next/link";
 import { ChevronLeft } from "lucide-react";
 import { ADVICE_TRACKS } from "@/data/advice";
 import type { AdvicePerson, AdviceSection } from "@/data/advice";
@@ -72,7 +73,6 @@ function Section({ section }: { section: AdviceSection }) {
 
 export function AdviceView() {
   const [active, setActive] = useState(ADVICE_TRACKS[0].slug);
-  const [menuOpen, setMenuOpen] = useState(false);
   const track =
     ADVICE_TRACKS.find((t) => t.slug === active) ?? ADVICE_TRACKS[0];
 
@@ -96,27 +96,24 @@ export function AdviceView() {
         {/* Sidebar menu */}
         <aside className="lg:sticky lg:top-20 lg:self-start">
           <div className="rounded-xl border border-navy-100 bg-white p-4 shadow-card">
-            <button
-              type="button"
-              onClick={() => setMenuOpen((v) => !v)}
-              className="mb-2 flex w-full items-center gap-1.5 text-sm font-semibold text-teal-700 lg:cursor-default"
+            <Link
+              href="/"
+              className="mb-3 flex w-full items-center gap-1.5 text-sm font-semibold text-teal-700 transition-colors hover:text-teal-800"
             >
               <ChevronLeft className="h-4 w-4" />
+              Back to home
+            </Link>
+            <p className="mb-2 px-1 text-xs font-semibold uppercase tracking-wider text-navy-400">
               Tracks
-            </button>
-            <nav
-              className={`${menuOpen ? "block" : "hidden"} space-y-1 lg:block`}
-            >
+            </p>
+            <nav className="space-y-1">
               {ADVICE_TRACKS.map((t) => {
                 const isActive = t.slug === active;
                 return (
                   <button
                     key={t.slug}
                     type="button"
-                    onClick={() => {
-                      setActive(t.slug);
-                      setMenuOpen(false);
-                    }}
+                    onClick={() => setActive(t.slug)}
                     className={`flex w-full items-center border-l-2 py-2 pl-3 pr-2 text-left text-sm transition-colors ${
                       isActive
                         ? "border-teal-500 font-medium text-navy-900"
