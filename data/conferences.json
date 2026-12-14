@@ -1,0 +1,117 @@
+[
+  {
+    "tier": "Tier 1",
+    "title": "National neurosurgery meetings",
+    "blurb": "The major North American neurosurgery meetings, where medical students can submit abstracts for poster and oral presentations.",
+    "groups": [
+      {
+        "name": null,
+        "conferences": [
+          { "name": "AANS Annual Scientific Meeting", "org": "American Association of Neurological Surgeons", "url": "https://annualmeeting.aans.org/" },
+          { "name": "CNS Annual Meeting", "org": "Congress of Neurological Surgeons", "url": "https://www.cns.org/annualmeeting" },
+          { "name": "Joint Pediatric Section Annual Meeting (AANS/CNS)", "org": "AANS/CNS Section on Pediatric Neurosurgery", "url": "https://pedsneurosurgery.org/" },
+          { "name": "2027 Spine Summit", "org": "AANS/CNS Section on Spine", "url": "https://www.spinesection.org/" }
+        ]
+      }
+    ]
+  },
+  {
+    "tier": "Tier 2",
+    "title": "Regional and state meetings",
+    "blurb": "Regional and state neurosurgical societies, often more accessible for a first presentation.",
+    "groups": [
+      {
+        "name": null,
+        "conferences": [
+          { "name": "77th Southern Neurosurgical Society Annual Meeting", "org": "Southern Neurosurgical Society", "url": "https://www.southernneurosurgery.org/" },
+          { "name": "Illinois State Neurosurgical Society Annual Meeting", "org": "Illinois State Neurosurgical Society", "url": "https://isns.wildapricot.org/" },
+          { "name": "Western Neurosurgical Society Annual Meeting", "org": "Western Neurosurgical Society", "url": "https://www.westnsurg.org/" },
+          { "name": "New England Neurosurgical Society Annual Meeting", "org": "New England Neurosurgical Society", "url": "https://www.newenglandneurosurgicalsociety.org/" },
+          { "name": "Rocky Mountain Neurosurgical Society Annual Meeting", "org": "Rocky Mountain Neurosurgical Society", "url": "https://eventleaf.com/e/RMNS2026" },
+          { "name": "Neurosurgical Society of the Virginias", "org": "Neurosurgical Society of the Virginias", "url": "https://www.nsgyva.org/" }
+        ]
+      }
+    ]
+  },
+  {
+    "tier": "Tier 3",
+    "title": "Subspecialty meetings",
+    "blurb": "Subspecialty society meetings, useful when your project fits a specific area of neurosurgery.",
+    "groups": [
+      {
+        "name": "Skull base and tumor",
+        "conferences": [
+          { "name": "NASBS Annual Meeting", "org": "North American Skull Base Society", "url": "https://www.nasbs.org/" },
+          { "name": "SNO Annual Meeting", "org": "Society for Neuro-Oncology", "url": "https://www.soc-neuro-onc.org/" },
+          { "name": "EANO and SNO Joint Meeting on Pediatric Neuro-Oncology", "org": "EANO / Society for Neuro-Oncology", "url": "https://www.soc-neuro-onc.org/" },
+          { "name": "ENDO 2027", "org": "Endocrine Society", "url": "https://www.endocrine.org/" },
+          { "name": "2027 Neuro-Endocrine Pituitary Conference", "org": "Pacific Neuroscience Institute", "url": "https://www.pacificneuroscienceinstitute.org/" }
+        ]
+      },
+      {
+        "name": "Neurotrauma and critical care",
+        "conferences": [
+          { "name": "Neurotrauma 2027", "org": "National Neurotrauma Society", "url": "https://www.neurotrauma.org/" },
+          { "name": "NCS 25th Annual Meeting", "org": "Neurocritical Care Society", "url": "https://www.neurocriticalcare.org/" },
+          { "name": "ACRM Annual Conference", "org": "American Congress of Rehabilitation Medicine", "url": "https://conference.acrm.org/" },
+          { "name": "AAST Annual Meeting", "org": "American Association for the Surgery of Trauma", "url": "https://www.aast.org/" }
+        ]
+      },
+      {
+        "name": "Spine",
+        "conferences": [
+          { "name": "NASS 2027", "org": "North American Spine Society", "url": "https://www.spine.org/am" },
+          { "name": "Scoliosis Research Society, 62nd Annual Meeting", "org": "Scoliosis Research Society", "url": "https://www.srs.org/" },
+          { "name": "SpineWeek 2027 (incl. ISSLS)", "org": "International Society for the Study of the Lumbar Spine", "url": "https://www.issls.org/" },
+          { "name": "SMISS Annual Forum", "org": "Society for Minimally Invasive Spine Surgery", "url": "https://smiss.org/" },
+          { "name": "Cervical Spine Research Society", "org": "Cervical Spine Research Society", "url": "https://www.csrs.org/" },
+          { "name": "ISASS", "org": "International Society for the Advancement of Spine Surgery", "url": "https://www.isass.org/" },
+          { "name": "ASPN 2027", "org": "American Society for Peripheral Nerve", "url": "https://www.peripheralnerve.org/meeting" }
+        ]
+      },
+      {
+        "name": "Cerebrovascular",
+        "conferences": [
+          { "name": "International Stroke Conference 2027", "org": "American Heart Association", "url": "https://professional.heart.org/" },
+          { "name": "SNIS Annual Meeting", "org": "Society of NeuroInterventional Surgery", "url": "https://www.snisonline.org/meetings" },
+          { "name": "SVIN Annual Meeting", "org": "Society of Vascular and Interventional Neurology", "url": "https://www.svin.org/" }
+        ]
+      },
+      {
+        "name": "Functional, epilepsy and pain",
+        "conferences": [
+          { "name": "NANS 2027", "org": "North American Neuromodulation Society", "url": "https://www.neuromodulation.org/" },
+          { "name": "AES Annual Meeting", "org": "American Epilepsy Society", "url": "https://www.aesnet.org/" },
+          { "name": "ASSFN Biennial Meeting", "org": "American Society for Stereotactic and Functional Neurosurgery", "url": "https://www.assfn.org/" }
+        ]
+      },
+      {
+        "name": "Radiosurgery",
+        "conferences": [
+          { "name": "2027 RSS Scientific Meeting", "org": "Radiosurgery Society", "url": "https://www.therss.org/" },
+          { "name": "ASTRO 2027", "org": "American Society for Radiation Oncology", "url": "https://www.astro.org/" }
+        ]
+      }
+    ]
+  },
+  {
+    "tier": "Tier 4",
+    "title": "International",
+    "blurb": "International congresses and meetings.",
+    "groups": [
+      {
+        "name": null,
+        "conferences": [
+          { "name": "EANS 2027 Congress", "org": "European Association of Neurosurgical Societies", "url": "https://www.eans.org/" },
+          { "name": "CNSF Congress 2027", "org": "Canadian Neurological Sciences Federation", "url": "https://www.cnsf.org/congress" },
+          { "name": "16th World Congress on Brain Injury", "org": "International Brain Injury Association", "url": "https://www.internationalbrain.org/" },
+          { "name": "20th WFNS World Congress", "org": "World Federation of Neurosurgical Societies", "url": "https://www.wfns.org/" },
+          { "name": "EUROSPINE 2027", "org": "EUROSPINE", "url": "https://www.eurospine.org/" },
+          { "name": "EANO and EORTC CNS Metastasis Meeting", "org": "European Association of Neuro-Oncology", "url": "https://www.eano.eu/" },
+          { "name": "SBNS Glasgow 2027 and SBNS Leeds 2027", "org": "Society of British Neurological Surgeons", "url": "https://www.sbns.org.uk/" },
+          { "name": "Queen Square International Skull Base Masterclass", "org": "Society of British Neurological Surgeons", "url": "https://www.sbns.org.uk/" }
+        ]
+      }
+    ]
+  }
+]

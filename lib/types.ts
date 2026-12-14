@@ -25,3 +25,21 @@ export interface Program {
   requirementLink: string;
   builtForNoHome: boolean;
 }
+
+export interface Conference {
+  name: string;
+  org: string;
+  url: string;
+}
+
+export interface ConferenceGroup {
+  name: string | null;
+  conferences: Conference[];
+}
+
+export interface ConferenceTier {
+  tier: string;
+  title: string;
+  blurb: string;
+  groups: ConferenceGroup[];
+}

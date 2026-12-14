@@ -40,6 +40,11 @@ export function Footer() {
                 </Link>
               </li>
               <li>
+                <Link href="/conferences" className="hover:text-teal-700">
+                  Conferences
+                </Link>
+              </li>
+              <li>
                 <Link href="/no-home-program" className="hover:text-teal-700">
                   No Home Program
                 </Link>
