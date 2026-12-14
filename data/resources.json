@@ -1,5 +1,59 @@
 [
   {
+    "id": "r218",
+    "name": "2020 Mayo Clinic Neurosurgery Medical Student Subinternship: Pediatric",
+    "description": "",
+    "url": "https://www.youtube.com/watch?v=2NO74Z3SsVI",
+    "access": "",
+    "organization": "",
+    "categories": [
+      "YouTube",
+      "Education"
+    ],
+    "rawCategories": [
+      "YouTube"
+    ],
+    "noHomeStatus": "unknown",
+    "sources": [],
+    "postLinks": []
+  },
+  {
+    "id": "r230",
+    "name": "2025 MSM Neurosurgery Match Panel",
+    "description": "",
+    "url": "https://www.youtube.com/watch?v=PEHGKnhOw8M",
+    "access": "",
+    "organization": "",
+    "categories": [
+      "YouTube",
+      "Application & Match Guidance"
+    ],
+    "rawCategories": [
+      "YouTube"
+    ],
+    "noHomeStatus": "unknown",
+    "sources": [],
+    "postLinks": []
+  },
+  {
+    "id": "r245",
+    "name": "A Neurosurgeon's Advice for Medical Students",
+    "description": "",
+    "url": "https://www.youtube.com/watch?v=39-BwDUywRc",
+    "access": "",
+    "organization": "",
+    "categories": [
+      "YouTube",
+      "Application & Match Guidance"
+    ],
+    "rawCategories": [
+      "YouTube"
+    ],
+    "noHomeStatus": "unknown",
+    "sources": [],
+    "postLinks": []
+  },
+  {
     "id": "r061",
     "name": "AAMC 2027 ERAS Residency Timeline",
     "description": "Official application opening, submission, and program review dates for the 2027 Match cycle.",
@@ -227,6 +281,24 @@
     "postLinks": []
   },
   {
+    "id": "r239",
+    "name": "Acing the Interview: Tips for the Neurosurgery Match",
+    "description": "",
+    "url": "https://www.youtube.com/watch?v=0LGahA3EQBw",
+    "access": "",
+    "organization": "",
+    "categories": [
+      "YouTube",
+      "Application & Match Guidance"
+    ],
+    "rawCategories": [
+      "YouTube"
+    ],
+    "noHomeStatus": "unknown",
+    "sources": [],
+    "postLinks": []
+  },
+  {
     "id": "r058",
     "name": "Admit.org Residency tools",
     "description": "Program list builder, application manager, and crowdsourced interview invite tracking.",
@@ -247,6 +319,42 @@
     "postLinks": [
       "https://www.reddit.com/r/medicalschool/comments/1qdyx9v/"
     ]
+  },
+  {
+    "id": "r241",
+    "name": "Advice for Early Medical Students Considering Neurosurgery",
+    "description": "",
+    "url": "https://www.youtube.com/watch?v=diBwNFQJ9lg",
+    "access": "",
+    "organization": "",
+    "categories": [
+      "YouTube",
+      "Application & Match Guidance"
+    ],
+    "rawCategories": [
+      "YouTube"
+    ],
+    "noHomeStatus": "unknown",
+    "sources": [],
+    "postLinks": []
+  },
+  {
+    "id": "r234",
+    "name": "Advice for First Year Medical Students (The Neurosurgery Journey)",
+    "description": "",
+    "url": "https://www.youtube.com/watch?v=Mt3_JOyjFo4",
+    "access": "",
+    "organization": "",
+    "categories": [
+      "YouTube",
+      "Application & Match Guidance"
+    ],
+    "rawCategories": [
+      "YouTube"
+    ],
+    "noHomeStatus": "unknown",
+    "sources": [],
+    "postLinks": []
   },
   {
     "id": "r035",
@@ -289,6 +397,24 @@
     ]
   },
   {
+    "id": "r231",
+    "name": "Applying for Neurosurgery: Association of Residency Administrators",
+    "description": "",
+    "url": "https://www.youtube.com/watch?v=9mQkuWeOl_8",
+    "access": "",
+    "organization": "",
+    "categories": [
+      "YouTube",
+      "Application & Match Guidance"
+    ],
+    "rawCategories": [
+      "YouTube"
+    ],
+    "noHomeStatus": "unknown",
+    "sources": [],
+    "postLinks": []
+  },
+  {
     "id": "r082",
     "name": "ASSFN AMPLify Program",
     "description": "Funded program for medical students and residents who are interested in functional/stereotactic neurosurgery. The program provides mentorship, coursework, and a 3-month visiting fellowship at a mentor institution.",
@@ -309,6 +435,23 @@
     "postLinks": [
       "https://www.instagram.com/p/DcQ0_IECatx/?utm_source=ig_web_copy_link&obrf=NTc4MTIwNjQ2YQ=="
     ]
+  },
+  {
+    "id": "r243",
+    "name": "Away Rotation Advice and Requirements for Medical School Clinical Rotations",
+    "description": "",
+    "url": "https://www.youtube.com/watch?v=lzWhnLgHF0E",
+    "access": "",
+    "organization": "",
+    "categories": [
+      "YouTube"
+    ],
+    "rawCategories": [
+      "YouTube"
+    ],
+    "noHomeStatus": "unknown",
+    "sources": [],
+    "postLinks": []
   },
   {
     "id": "r014",
@@ -429,6 +572,24 @@
     "postLinks": [
       "https://www.instagram.com/p/DaQobhzx4ai/?utm_source=ig_web_copy_link&exln=MzRlODBiNWFlZA==&srtk=MzRlODBiNWFlZA=="
     ]
+  },
+  {
+    "id": "r236",
+    "name": "Breaking Down the 58% Neurosurgery Match Rate (MD vs. DO vs. IMG)",
+    "description": "",
+    "url": "https://www.youtube.com/watch?v=U84wLYhFPTo",
+    "access": "",
+    "organization": "",
+    "categories": [
+      "YouTube",
+      "Application & Match Guidance"
+    ],
+    "rawCategories": [
+      "YouTube"
+    ],
+    "noHomeStatus": "unknown",
+    "sources": [],
+    "postLinks": []
   },
   {
     "id": "r002",
@@ -598,6 +759,78 @@
     ]
   },
   {
+    "id": "r208",
+    "name": "Dr. Nicole Moayeri on Mentorship in Neurosurgery",
+    "description": "",
+    "url": "https://www.youtube.com/watch?v=KZQce0XZ2cE",
+    "access": "",
+    "organization": "",
+    "categories": [
+      "YouTube",
+      "Mentorship & Networking"
+    ],
+    "rawCategories": [
+      "YouTube"
+    ],
+    "noHomeStatus": "unknown",
+    "sources": [],
+    "postLinks": []
+  },
+  {
+    "id": "r222",
+    "name": "Episode 14: Hot on the Trail, A Field Guide to the Neurosurgery Residency",
+    "description": "",
+    "url": "https://www.youtube.com/watch?v=9PLkpE4f3A8",
+    "access": "",
+    "organization": "",
+    "categories": [
+      "YouTube",
+      "Application & Match Guidance"
+    ],
+    "rawCategories": [
+      "YouTube"
+    ],
+    "noHomeStatus": "unknown",
+    "sources": [],
+    "postLinks": []
+  },
+  {
+    "id": "r224",
+    "name": "Episode 2: Building Your Portfolio for Neurosurgery Match Success",
+    "description": "",
+    "url": "https://www.youtube.com/watch?v=yfcvBDezzns",
+    "access": "",
+    "organization": "",
+    "categories": [
+      "YouTube",
+      "Application & Match Guidance"
+    ],
+    "rawCategories": [
+      "YouTube"
+    ],
+    "noHomeStatus": "unknown",
+    "sources": [],
+    "postLinks": []
+  },
+  {
+    "id": "r221",
+    "name": "Everything It Took to Match to Neurosurgery Residency",
+    "description": "",
+    "url": "https://www.youtube.com/watch?v=zvaE54cjo5k",
+    "access": "",
+    "organization": "",
+    "categories": [
+      "YouTube",
+      "Application & Match Guidance"
+    ],
+    "rawCategories": [
+      "YouTube"
+    ],
+    "noHomeStatus": "unknown",
+    "sources": [],
+    "postLinks": []
+  },
+  {
     "id": "r001",
     "name": "EXPANSE",
     "description": "Summer research across partner institutions, with ongoing research training, career mentorship and clinical observation",
@@ -644,6 +877,147 @@
     "postLinks": [
       "https://www.reddit.com/r/medicalschool/comments/17um1vq/"
     ]
+  },
+  {
+    "id": "r210",
+    "name": "Guidance for Finding Research and Conferences",
+    "description": "",
+    "url": "https://www.youtube.com/watch?v=npKgG-nIE-U",
+    "access": "",
+    "organization": "",
+    "categories": [
+      "YouTube",
+      "Research Opportunities"
+    ],
+    "rawCategories": [
+      "YouTube"
+    ],
+    "noHomeStatus": "unknown",
+    "sources": [],
+    "postLinks": []
+  },
+  {
+    "id": "r216",
+    "name": "How to Ace Your Neurosurgery Sub-Internship (MedSchool Mentor)",
+    "description": "",
+    "url": "https://www.youtube.com/watch?v=Ro-ssXKlO40",
+    "access": "",
+    "organization": "",
+    "categories": [
+      "YouTube"
+    ],
+    "rawCategories": [
+      "YouTube"
+    ],
+    "noHomeStatus": "unknown",
+    "sources": [],
+    "postLinks": []
+  },
+  {
+    "id": "r217",
+    "name": "How To Be a Great Neurosurgery Sub-I & Student",
+    "description": "",
+    "url": "https://www.youtube.com/watch?v=YBtCkJRpyRQ",
+    "access": "",
+    "organization": "",
+    "categories": [
+      "YouTube"
+    ],
+    "rawCategories": [
+      "YouTube"
+    ],
+    "noHomeStatus": "unknown",
+    "sources": [],
+    "postLinks": []
+  },
+  {
+    "id": "r215",
+    "name": "How to Crush Your Neurosurgery Rotation",
+    "description": "",
+    "url": "https://www.youtube.com/watch?v=kwlQqacVLbc",
+    "access": "",
+    "organization": "",
+    "categories": [
+      "YouTube"
+    ],
+    "rawCategories": [
+      "YouTube"
+    ],
+    "noHomeStatus": "unknown",
+    "sources": [],
+    "postLinks": []
+  },
+  {
+    "id": "r235",
+    "name": "How to Frame Research: Neurosurgery Match Success",
+    "description": "",
+    "url": "https://www.youtube.com/watch?v=nwCcyI9aFKY",
+    "access": "",
+    "organization": "",
+    "categories": [
+      "YouTube",
+      "Application & Match Guidance"
+    ],
+    "rawCategories": [
+      "YouTube"
+    ],
+    "noHomeStatus": "unknown",
+    "sources": [],
+    "postLinks": []
+  },
+  {
+    "id": "r242",
+    "name": "How to Get Into Neurosurgery Residency",
+    "description": "",
+    "url": "https://www.youtube.com/watch?v=jIdxlhD2b00",
+    "access": "",
+    "organization": "",
+    "categories": [
+      "YouTube",
+      "Application & Match Guidance"
+    ],
+    "rawCategories": [
+      "YouTube"
+    ],
+    "noHomeStatus": "unknown",
+    "sources": [],
+    "postLinks": []
+  },
+  {
+    "id": "r226",
+    "name": "How to Match Neurosurgery in 2026!",
+    "description": "",
+    "url": "https://www.youtube.com/watch?v=k8KHUTrxhRQ",
+    "access": "",
+    "organization": "",
+    "categories": [
+      "YouTube",
+      "Application & Match Guidance"
+    ],
+    "rawCategories": [
+      "YouTube"
+    ],
+    "noHomeStatus": "unknown",
+    "sources": [],
+    "postLinks": []
+  },
+  {
+    "id": "r237",
+    "name": "Inside the Match: Program Director Panel, South Neurosurgery",
+    "description": "",
+    "url": "https://www.youtube.com/watch?v=ec6nY0Cyq0I",
+    "access": "",
+    "organization": "",
+    "categories": [
+      "YouTube",
+      "Application & Match Guidance"
+    ],
+    "rawCategories": [
+      "YouTube"
+    ],
+    "noHomeStatus": "unknown",
+    "sources": [],
+    "postLinks": []
   },
   {
     "id": "r030",
@@ -720,6 +1094,23 @@
     "sources": [
       "Google"
     ],
+    "postLinks": []
+  },
+  {
+    "id": "r211",
+    "name": "Mastering VSLO: Applying to Neurosurgery Sub-Internships",
+    "description": "",
+    "url": "https://www.youtube.com/watch?v=l7VTM5rYht4",
+    "access": "",
+    "organization": "",
+    "categories": [
+      "YouTube"
+    ],
+    "rawCategories": [
+      "YouTube"
+    ],
+    "noHomeStatus": "unknown",
+    "sources": [],
     "postLinks": []
   },
   {
@@ -934,6 +1325,24 @@
     "postLinks": []
   },
   {
+    "id": "r228",
+    "name": "Neurological Surgery Specialty Spotlight: Optimal Strategies for Your Residency",
+    "description": "",
+    "url": "https://www.youtube.com/watch?v=3lC7dHyOnRg",
+    "access": "",
+    "organization": "",
+    "categories": [
+      "YouTube",
+      "Application & Match Guidance"
+    ],
+    "rawCategories": [
+      "YouTube"
+    ],
+    "noHomeStatus": "unknown",
+    "sources": [],
+    "postLinks": []
+  },
+  {
     "id": "r070",
     "name": "Neurosrugery Research and Education Foundation (NREF) Medical student Summer Research Program",
     "description": "Funded summer neurosurgery resesarch program. Connects students with mentor to do project with.",
@@ -975,6 +1384,94 @@
     "sources": [
       "Google"
     ],
+    "postLinks": []
+  },
+  {
+    "id": "r238",
+    "name": "Neurosurgery Interview Prep",
+    "description": "",
+    "url": "https://www.youtube.com/shorts/l-UJnl13XIw",
+    "access": "",
+    "organization": "",
+    "categories": [
+      "YouTube",
+      "Application & Match Guidance"
+    ],
+    "rawCategories": [
+      "YouTube"
+    ],
+    "noHomeStatus": "unknown",
+    "sources": [],
+    "postLinks": []
+  },
+  {
+    "id": "r212",
+    "name": "Neurosurgery Sub-I & Emotional Intelligence",
+    "description": "",
+    "url": "https://www.youtube.com/watch?v=HKUmZCSxVwQ",
+    "access": "",
+    "organization": "",
+    "categories": [
+      "YouTube"
+    ],
+    "rawCategories": [
+      "YouTube"
+    ],
+    "noHomeStatus": "unknown",
+    "sources": [],
+    "postLinks": []
+  },
+  {
+    "id": "r219",
+    "name": "Neurosurgery Sub-I & Student Anatomy Basics",
+    "description": "",
+    "url": "https://www.youtube.com/watch?v=rk_bUr4-S3k",
+    "access": "",
+    "organization": "",
+    "categories": [
+      "YouTube",
+      "Education"
+    ],
+    "rawCategories": [
+      "YouTube"
+    ],
+    "noHomeStatus": "unknown",
+    "sources": [],
+    "postLinks": []
+  },
+  {
+    "id": "r220",
+    "name": "Neurosurgery Sub-I & Student Operating Room Introduction",
+    "description": "",
+    "url": "https://www.youtube.com/watch?v=S1CB6wA8IA0",
+    "access": "",
+    "organization": "",
+    "categories": [
+      "YouTube",
+      "Education"
+    ],
+    "rawCategories": [
+      "YouTube"
+    ],
+    "noHomeStatus": "unknown",
+    "sources": [],
+    "postLinks": []
+  },
+  {
+    "id": "r214",
+    "name": "Neurosurgery Sub-I Guidance",
+    "description": "",
+    "url": "https://www.youtube.com/watch?v=lk64NIWZNsw",
+    "access": "",
+    "organization": "",
+    "categories": [
+      "YouTube"
+    ],
+    "rawCategories": [
+      "YouTube"
+    ],
+    "noHomeStatus": "unknown",
+    "sources": [],
     "postLinks": []
   },
   {
@@ -1080,6 +1577,24 @@
     "postLinks": [
       "https://www.reddit.com/r/medicalschool/comments/1v3rnmg/"
     ]
+  },
+  {
+    "id": "r244",
+    "name": "No Research Year, No Problem: How She Built a Neurosurgery Portfolio",
+    "description": "",
+    "url": "https://www.youtube.com/watch?v=bJhkdg7ZO6w",
+    "access": "",
+    "organization": "",
+    "categories": [
+      "YouTube",
+      "Application & Match Guidance"
+    ],
+    "rawCategories": [
+      "YouTube"
+    ],
+    "noHomeStatus": "unknown",
+    "sources": [],
+    "postLinks": []
   },
   {
     "id": "r011",
@@ -1220,6 +1735,24 @@
     "postLinks": []
   },
   {
+    "id": "r223",
+    "name": "Optimal Strategies for Your Residency Application, Neurological Surgery",
+    "description": "",
+    "url": "https://www.youtube.com/watch?v=bVoTFqHgwbE",
+    "access": "",
+    "organization": "",
+    "categories": [
+      "YouTube",
+      "Application & Match Guidance"
+    ],
+    "rawCategories": [
+      "YouTube"
+    ],
+    "noHomeStatus": "unknown",
+    "sources": [],
+    "postLinks": []
+  },
+  {
     "id": "r203",
     "name": "Pitt Neurosurgery Infographics Resource Guide",
     "description": "Free visual summaries of neurosurgical topics made by University of Pittsburgh faculty.",
@@ -1299,6 +1832,59 @@
     "postLinks": [
       "https://www.instagram.com/p/Dd59xgtNy8I/?utm_source=ig_web_copy_link&dlrf=NTc4MTIwNjQ2YQ=="
     ]
+  },
+  {
+    "id": "r227",
+    "name": "Residency Application Series: Lessons Learned from Two Neurosurgery Applicants",
+    "description": "",
+    "url": "https://www.youtube.com/watch?v=s-bzxN2mzvI",
+    "access": "",
+    "organization": "",
+    "categories": [
+      "YouTube",
+      "Application & Match Guidance"
+    ],
+    "rawCategories": [
+      "YouTube"
+    ],
+    "noHomeStatus": "unknown",
+    "sources": [],
+    "postLinks": []
+  },
+  {
+    "id": "r225",
+    "name": "Residency Application Series: Neurosurgery Applications in a Pandemic",
+    "description": "",
+    "url": "https://www.youtube.com/watch?v=AG5p9t15uG4",
+    "access": "",
+    "organization": "",
+    "categories": [
+      "YouTube",
+      "Application & Match Guidance"
+    ],
+    "rawCategories": [
+      "YouTube"
+    ],
+    "noHomeStatus": "unknown",
+    "sources": [],
+    "postLinks": []
+  },
+  {
+    "id": "r213",
+    "name": "Residency Application Series: The Resident's Perspective on Sub-Internships",
+    "description": "",
+    "url": "https://www.youtube.com/watch?v=trOMUQ-20oM",
+    "access": "",
+    "organization": "",
+    "categories": [
+      "YouTube"
+    ],
+    "rawCategories": [
+      "YouTube"
+    ],
+    "noHomeStatus": "unknown",
+    "sources": [],
+    "postLinks": []
   },
   {
     "id": "r057",
@@ -1481,6 +2067,24 @@
     ]
   },
   {
+    "id": "r209",
+    "name": "Summer Research Scholarship in Neurosurgery: Experience at Pitt",
+    "description": "",
+    "url": "https://www.youtube.com/watch?v=_TbYXUTfh6w",
+    "access": "",
+    "organization": "",
+    "categories": [
+      "YouTube",
+      "Research Opportunities"
+    ],
+    "rawCategories": [
+      "YouTube"
+    ],
+    "noHomeStatus": "unknown",
+    "sources": [],
+    "postLinks": []
+  },
+  {
     "id": "r019",
     "name": "Texas STAR",
     "description": "Survey data from residency applicants to help students decide where to apply",
@@ -1540,6 +2144,24 @@
     ]
   },
   {
+    "id": "r240",
+    "name": "The Real Secret to Standing Out in Neurosurgery",
+    "description": "",
+    "url": "https://www.youtube.com/watch?v=iuHGaAsKYZ8",
+    "access": "",
+    "organization": "",
+    "categories": [
+      "YouTube",
+      "Application & Match Guidance"
+    ],
+    "rawCategories": [
+      "YouTube"
+    ],
+    "noHomeStatus": "unknown",
+    "sources": [],
+    "postLinks": []
+  },
+  {
     "id": "r012",
     "name": "The Rhoton Collection",
     "description": "Neuroanatomy slides, lectures and interactive 2D/3D atlas for independent study",
@@ -1556,6 +2178,24 @@
     "sources": [
       "Google"
     ],
+    "postLinks": []
+  },
+  {
+    "id": "r233",
+    "name": "The Role of Research & Shared Objective Mentorship When Applying",
+    "description": "",
+    "url": "https://www.youtube.com/watch?v=PrrC4J2XCl0",
+    "access": "",
+    "organization": "",
+    "categories": [
+      "YouTube",
+      "Application & Match Guidance"
+    ],
+    "rawCategories": [
+      "YouTube"
+    ],
+    "noHomeStatus": "unknown",
+    "sources": [],
     "postLinks": []
   },
   {
@@ -1861,6 +2501,24 @@
     ]
   },
   {
+    "id": "r232",
+    "name": "Virtual Training Camp West: Advice for Early Medical Students",
+    "description": "",
+    "url": "https://www.youtube.com/watch?v=tF0YO7YJJHU",
+    "access": "",
+    "organization": "",
+    "categories": [
+      "YouTube",
+      "Application & Match Guidance"
+    ],
+    "rawCategories": [
+      "YouTube"
+    ],
+    "noHomeStatus": "unknown",
+    "sources": [],
+    "postLinks": []
+  },
+  {
     "id": "r026",
     "name": "Weill Cornell Medical Student Neurosurgery Fellowship",
     "description": "One-year pediatric neuro-oncology research fellowship with graduate coursework",
@@ -1897,6 +2555,24 @@
     "sources": [
       "Google"
     ],
+    "postLinks": []
+  },
+  {
+    "id": "r229",
+    "name": "Why I Did a Neurosurgery Pre-Residency Fellowship",
+    "description": "",
+    "url": "https://www.youtube.com/shorts/hJ2lTCa-O6k",
+    "access": "",
+    "organization": "",
+    "categories": [
+      "YouTube",
+      "Application & Match Guidance"
+    ],
+    "rawCategories": [
+      "YouTube"
+    ],
+    "noHomeStatus": "unknown",
+    "sources": [],
     "postLinks": []
   },
   {

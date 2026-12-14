@@ -93,4 +93,5 @@ export const DIRECTORY_CATEGORIES = [
   "Application & Match Guidance",
   "Community",
   "Without a Home Program",
+  "YouTube",
 ];
