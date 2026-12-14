@@ -1192,6 +1192,23 @@
     "postLinks": []
   },
   {
+    "id": "r264",
+    "name": "Johns Hopkins Neurosurgery Pain Research Award",
+    "description": "A one- to two-year mentored research award for medical students conducting pain research in the Johns Hopkins Department of Neurosurgery. Applicants propose research relevant to pain and work with a Johns Hopkins neurosurgery faculty mentor.",
+    "url": "https://www.hopkinsmedicine.org/neurology-neurosurgery/specialty-areas/pain-institute/neurosurgery-pain-research-institute-scholar-award",
+    "access": "Needs a Johns Hopkins neurosurgery faculty mentor. The application includes a research proposal, references, NIH-format biosketch, budget with justification, and a mentor support letter.",
+    "organization": "Johns Hopkins Department of Neurosurgery",
+    "categories": [
+      "Research fellow position"
+    ],
+    "rawCategories": [
+      "Research"
+    ],
+    "noHomeStatus": "unknown",
+    "sources": [],
+    "postLinks": []
+  },
+  {
     "id": "r205",
     "name": "Journal of Neurosurgery: Neurosurgical Focus Videos",
     "description": "Operative and educational neurosurgery videos published on the AANS Neurosurgery YouTube channel.",
@@ -2643,6 +2660,23 @@
     "postLinks": [
       "https://www.instagram.com/p/DPmKYFpDirR/?utm_source=ig_web_copy_link&psln=NTc4MTIwNjQ2YQ=="
     ]
+  },
+  {
+    "id": "r265",
+    "name": "Vanderbilt Spine Outcomes Lab Internships",
+    "description": "The Vanderbilt Spine Outcomes Lab offers two-month summer and year-long research internships focused on neurosurgical and orthopedic spine outcomes. Interns gain experience in data collection, database management, biostatistics, and manuscript preparation, with exposure to spinal surgery.",
+    "url": "https://www.vumc.org/ssqol/education-and-training",
+    "access": "Open to medical students at any U.S. school. Two-month summer or year-long. Contact the program for details.",
+    "organization": "Vanderbilt University Medical Center",
+    "categories": [
+      "Research fellow position"
+    ],
+    "rawCategories": [
+      "Research"
+    ],
+    "noHomeStatus": "unknown",
+    "sources": [],
+    "postLinks": []
   },
   {
     "id": "r050",
