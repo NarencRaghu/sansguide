@@ -4,6 +4,7 @@ import { HeroSearch } from "@/components/HeroSearch";
 import { CategoryCard } from "@/components/CategoryCard";
 import { ResourceCard } from "@/components/ResourceCard";
 import { HeroImage } from "@/components/HeroImage";
+import { MatchCountdown } from "@/components/MatchCountdown";
 import { CATEGORIES } from "@/lib/categories";
 import { resources } from "@/lib/data";
 
@@ -73,6 +74,11 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+
+      {/* Match Day countdown */}
+      <div className="py-12 sm:py-16">
+        <MatchCountdown />
+      </div>
 
       {/* Categories */}
       <section className="border-t border-navy-100 bg-navy-50/40">
