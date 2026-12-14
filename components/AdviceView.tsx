@@ -78,18 +78,31 @@ export function AdviceView() {
 
   return (
     <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
-      <header className="mb-8 max-w-3xl">
+      <header className="mb-10 max-w-3xl">
         <p className="text-xs font-medium uppercase tracking-wider text-teal-700">
           Student Access to NeuroSurgery
         </p>
         <h1 className="mt-2 text-3xl font-bold tracking-tight text-navy-900 sm:text-4xl">
-          Advice
+          Advice &amp; Insights
         </h1>
-        <p className="mt-3 text-navy-600">
-          Perspectives from across the neurosurgery pathway: students who got
-          here without a home program, residents who evaluate rotators, and a
-          program director on what matters in the match.
-        </p>
+        <div className="mt-4 space-y-4 text-pretty leading-relaxed text-navy-600">
+          <p>
+            The journey toward a career in neurosurgery looks a little different
+            for everyone. We&apos;ve gathered advice, experiences, and insights
+            from a program director, neurosurgery residents, and medical
+            students at different stages of training to share their perspectives
+            along the way.
+          </p>
+          <p>
+            We hope their experiences offer guidance, encouragement, and a
+            little reassurance as you navigate your own journey. Whether
+            you&apos;re just starting to explore neurosurgery or preparing for
+            the next steps, we hope you find something here that inspires you,
+            helps you grow, and reminds you that you don&apos;t have to figure
+            it all out on your own. We wish you the best of luck in your
+            journey!
+          </p>
+        </div>
       </header>
 
       <div className="grid gap-8 lg:grid-cols-[260px_1fr]">
