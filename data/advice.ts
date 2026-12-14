@@ -198,7 +198,7 @@ export const ADVICE_TRACKS: AdviceTrack[] = [
     label: "From a student",
     title: "Student perspective",
     blurb:
-      "Advice from medical students who pursued neurosurgery without a home program.",
+      "Advice from medical students pursuing neurosurgery.",
     sections: [
       {
         heading: "Getting started in neurosurgery",
