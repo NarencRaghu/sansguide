@@ -96,21 +96,49 @@ export const ADVICE_TRACKS: AdviceTrack[] = [
         person: {
           name: "Zachary Uram, MD",
           role: "Junior Resident, Loyola University Medical Center",
-          photo: null,
+          photo: "/advice/uram.jpg",
         },
-        intro:
-          "Questions we are collecting answers for from a junior resident. Answers coming soon.",
         qa: [
-          { q: "What does a strong sub-intern typically do throughout a day on service?" },
-          { q: "What time should a sub-intern arrive, and what should they have prepared before morning rounds?" },
-          { q: "How should a medical student conduct themselves in the operating room? What should they know or prepare before a case?" },
-          { q: "How should students present patients on rounds or when presenting a consult?" },
-          { q: "What are some of the most common mistakes you see medical students make during rotations?" },
-          { q: "How can students be helpful and proactive without getting in the way?" },
-          { q: "How should students interact with and build relationships with residents, nurses, advanced practice providers, and other members of the healthcare team?" },
-          { q: "How should students prepare for cases the night before? Are there particular resources or topics you recommend reviewing?" },
-          { q: "How should students approach asking questions during rounds, in the OR, or when working with residents?" },
-          { q: "Is there any other advice you would give medical students before starting their neurosurgery rotations?" },
+          {
+            q: "What does a strong sub-intern typically do throughout a day on service?",
+            a: "I think being a sub-intern is the hardest job you will ever have. The junior residents are learning themselves how to navigate the responsibilities of residency; managing medical students on top of that presents another challenge for them. Your job as a sub-I is to demonstrate your interest and find ways to be helpful without creating more work for the resident, which is easier said than done. Generally, there are a few things that residents would probably find universally helpful: in the morning, updating the handoff with objective measures (drain outputs for post-operative patients, any new imaging obtained over the last 24 hours, important overnight events as noted by nursing, etc.) can be a big help. Rounding on patients whose case you were in is also important, and you should be prepared to present on rounds. Come up with a plan, too! We appreciate you giving it your best effort rather than not thinking about a plan at all.\n\nAt Loyola, we really just expect sub-Is to go to the OR; this is your time to shine and demonstrate to the attendings that you're familiar with the case, the anatomy, common complications, etc. Other programs might have different expectations, so make sure you understand the workflow of each program you rotate at. We also like for you to check in at the end of the day once your case is done; when I was primarily manning the pager, I tried to send sub-Is home once their cases were done, but if there are procedures or anything interesting going on afterward, that's certainly your best opportunity to try an EVD or lumbar drain or whatever else we might have going on.\n\nMost importantly, go home when we tell you to! We're not sending you home because we don't like you; truly, it's that we remember what it's like being a sub-I. You will sometimes work more hours than the intern; maintaining that schedule for 3 months straight is brutal and you can feel burnt out. Take the opportunity to get out of the hospital, study for whatever you need to study for, and explore the city that you're in. As important as getting a feel for the hospital is, you're gonna be spending 7 years at wherever you match. Liking the surrounding area is also hugely important.",
+          },
+          {
+            q: "What time should a sub-intern arrive, and what should they have prepared before morning rounds?",
+            a: "This is also variable from program to program, and often year to year. Sub-Is at Loyola usually arrive around 4:45 to start preparing the list. I typically tried to be the first one at the hospital, so knowing everyone else's morning schedule is important. The best advice that I got when I was starting sub-Is was to just \u201calways be around\u201d. That doesn't mean that you have to linger in the work room and spend all day following the resident around, but if we text you that there's a procedure to be done and you're easily reachable and interested in watching/helping, that goes a long way. I personally really like teaching and letting you guys participate, and I bet my co-residents feel the same way.\n\nAs for what to prepare before rounds, the big thing is that you're able to present efficiently and comprehensively on your patients. I'd recommend presenting on patients in the ICU; they're typically the most medically active and will usually have imaging that we can discuss in rounds. Don't forget the little details; as med students it's easy to overlook little details, but those little details can mean the difference between a patient discharging and having to stay in the hospital another day.",
+          },
+          {
+            q: "How should a medical student conduct themselves in the operating room? What should they know or prepare before a case?",
+            a: "You should always assume you're going to scrub in. Unless a resident tells you that there isn't going to be much room, or that you'll have a better view of the microscope screen if you're not scrubbed, always plan to scrub. Introduce yourself to the OR nurses/staff and ask if you can get your gloves. Honestly in the beginning they probably won't trust you to drop your own gloves on the back table, so just offer to open them and hand them to the OR nurses. Similar to the advice above, just demonstrate your interest. Ask questions if you have them (but hold off until it's a \u201cgood\u201d time to do so; asking while the attending is manipulating the brain or clipping an aneurysm is probably a bad look). Don't be afraid to ask to do something; I got to do a lot of cool things on my sub-I because I asked.\n\nAs far as case prep goes, you should know what procedure we're doing, generally the steps that are involved, the relevant anatomy, and you should know the patient's history, i.e. why we're doing the surgery on this patient. You'll often get asked about indications for the surgery, especially if there are guidelines that might have swayed us toward operating.",
+          },
+          {
+            q: "How should students present patients on rounds or when presenting a consult?",
+            a: "Try to be as brief but as comprehensive as possible. Presenting is an art, one that we're all constantly improving on. If you're not sure if something is relevant or not, feel free to include it; better to have too much info than too little. When I'm presenting a consult, I usually give a one liner about the patient's history, what brought them into the hospital, what neurosurgical issue they have (along with the imaging that they've gotten done), and what I think needs to be done about it.\n\nPresenting on rounds is very similar; give the relevant background, overnight events, updates from the patient, and a plan for the day for that patient. Again, little details matter: does your patient have a foley that needs to come out before discharge? Are they awaiting insurance authorization for rehab? You should know what stands between your patient and discharge.",
+          },
+          {
+            q: "What are some of the most common mistakes you see medical students make during rotations?",
+            a: "I think the most common mistake I see is students becoming overly/falsely confident too quickly. If a resident asks you to do something, arguing or giving pushback is obviously frowned upon if their request is within reason. You're here to learn, and that's what we want for you. Demonstrating that you're not a team player is the fastest way to end up on the wrong side of things with the residents.",
+          },
+          {
+            q: "How can students be helpful and proactive without getting in the way?",
+            a: "This is why being a sub-I is so difficult. Every resident is going to want different things from you as a sub-I. Some of them will want you to be proactive and reach out to other specialties/ancillary services if you hear us discussing that plan on rounds, while others will want you to take more of an \u201cobserver\u201d role. It's your job to figure out which resident wants what from you. I think the most successful students are the ones who frequently ask if there is anything that they can help with; that gives the resident the opportunity to ask for help in whichever way they need.",
+          },
+          {
+            q: "How should students interact with and build relationships with residents, nurses, advanced practice providers, and other members of the healthcare team?",
+            a: "The best bet is to be professional and respectful. I have found that being nice to everyone goes a long way and will make your life easier; nurses, physical therapists, unit clerks, etc. will be happier to help you if they like you. Obviously the residents have spent a lot of time together; the strict professionalism that you start a rotation with will likely give way to a more collegial and friendly relationship before the end of the rotation. Just feel it out; part of residency and medicine (and really any career) is navigating the personalities of your coworkers. If you get good at that, you're gonna enjoy your time at the hospital so much more.",
+          },
+          {
+            q: "How should students prepare for cases the night before? Are there particular resources or topics you recommend reviewing?",
+            a: "There are plenty of neurosurgical atlases or online resources that you can use to prepare for cases. I have always found that YouTube videos go a long way because you can find some good operative videos that demonstrate the anatomy and the tools we're likely going to be using.\n\nYou should also review your patient's imaging extensively; you should be able to point out exactly where the pathology is on their scans. Obviously that can be challenging; in my experience you can always ask a resident to walk you through the scans and show you if you're struggling.",
+          },
+          {
+            q: "How should students approach asking questions during rounds, in the OR, or when working with residents?",
+            a: "Absolutely ask whatever questions you come up with! Like I mentioned above, if we're actively retracting brain or doing something that requires a lot of attention, hold your question until there's a natural break in the action. Sometimes that means waiting until the end of a case to ask, but try your best to remember the question because that demonstrates to us that you're interested and were paying attention during the surgery.\n\nAs far as asking during rounds or with residents, there's a lot more opportunity. As long as the residents aren't actively running around putting out fires, you should be fine to ask whatever you're curious about.",
+          },
+          {
+            q: "Is there any other advice you would give medical students before starting their neurosurgery rotations?",
+            a: "Really, just try to have fun on your sub-Is. You're going to work hard, you're going to spend a lot of time in the hospital, and you're likely going to be tired. But this is an opportunity to immerse yourself in neurosurgery (likely more than you ever have been able to do before in med school), and to hang out with some cool residents. Make sure that you're going to the cases you're interested in. And make sure to be deliberate with your time outside of the hospital. Like I said, you're going to have opportunities to explore a new city; see if it's somewhere you feel like you can spend 7 years. Be a good student, develop good relationships with the residents and the attendings, and make sure you save some time for yourself! Good luck!",
+          },
         ],
       },
       {
@@ -176,19 +204,41 @@ export const ADVICE_TRACKS: AdviceTrack[] = [
         person: {
           name: "John Tsiang, MD",
           role: "Graduated Resident, Loyola University Medical Center",
-          photo: null,
+          photo: "/advice/tsiang.jpg",
         },
-        intro:
-          "Questions we are collecting answers for from a recently graduated resident. Answers coming soon.",
         qa: [
-          { q: "Looking back on medical school, what actually prepared you for residency?" },
-          { q: "What did you worry about as a student that didn't end up mattering?" },
-          { q: "What would you tell yourself as an M1?" },
-          { q: "What should students look for when choosing a residency program?" },
-          { q: "What was the hardest part of intern year, and how should newly matched students prepare?" },
-          { q: "How did you take care of yourself during residency?" },
-          { q: "How did you pick your career path after residency (fellowship, academic, community)?" },
-          { q: "What do you wish someone had told you right after you matched?" },
+          {
+            q: "Looking back on medical school, what actually prepared you for residency?",
+            a: "Not a lot, actually. My medical school gave me a very solid foundation of knowledge to build upon, which I may be taking for granted when answering this question. Residency is very different from medical school, and also very different from being a sub-intern/acting-intern.",
+          },
+          {
+            q: "What did you worry about as a student that didn't end up mattering?",
+            a: "The size of the residency program that I matched to didn't matter as much as I thought. When applying, I prioritized programs with larger cohorts of residents, thinking that cohort size was a proxy measurement for the number of cases performed annually at an institution. I thought a larger cohort also meant the call burden was more spread out. Neither of these ended up being true. I've rotated at programs that have larger cohorts, but residents have to triple scrub to meet their minimum requirements. In order to meet case minimums, programs with larger cohorts also will often send residents out to peripheral site rotations, which mitigates the ability to spread out the call burden. In retrospect, smaller programs may actually get residents into the OR earlier; these programs often employ APP support which lessens the burden on residents. Naturally, all of the above statements are generalizations that are painted with broad strokes. The bottom line here is to not discount a smaller program.",
+          },
+          {
+            q: "What would you tell yourself as an M1?",
+            a: "Visit and hang out with the Department of Neurosurgery as much as you can. Attend didactics, conferences, workshops. There's no need to be stiff or uptight with residents or attendings; try to make friends as much as you can.",
+          },
+          {
+            q: "What should students look for when choosing a residency program?",
+            a: "This is a very nuanced question, since there are so many variables to consider in a residency program: location, case volume, when residents get to go to the OR, research opportunities, etc. Programs can also misrepresent themselves and inflate clinical numbers. I think being able to answer the question, \u201cAre there personalities like myself, or personalities that I gravitate towards, in this residency program?\u201d helps inform whether a residency would be a good fit, and should perhaps be the number one consideration when applying. Naturally, this question can only be answered through rotating or interviewing at the program in question.",
+          },
+          {
+            q: "What was the hardest part of intern year, and how should newly matched students prepare?",
+            a: "The biggest struggle I had during the transition from medical school to residency was the triaging of tasks and getting things done off my list of tasks. This skill and mindset is absolutely necessary to be a good junior resident. However, with the way that medical school curriculums are set up, clinical rotations are more akin to shadowing, and there are very few chances to practice and train this skill. Perhaps some work experience before medical school as a barista or bartender in a busy cafe or bar would have helped.",
+          },
+          {
+            q: "How did you take care of yourself during residency?",
+            a: "I didn't take care of myself at all during junior residency. There was a span of about 5 years where I did not exercise. I had a rough time as a junior resident and focused all my energy on clinical work, which didn't leave much capacity to force myself to go exercise post-call(s). At most, taking care of myself meant going out to eat on my day off. Near the end of my fourth year, I noticed how deconditioned I was, and how sluggish I was feeling. As I transitioned into being a senior resident, my schedule, while less predictable, became more free, so I was able to make concerted efforts to be better about my health and exercise more. I feel much better now. My advice would be to try to join a gym or workout class, set a schedule, and keep at it throughout residency.",
+          },
+          {
+            q: "How did you decide on your career path after residency (fellowship, academic medicine, community practice, etc.)?",
+            a: "Aneurysms are how I got interested in neurosurgery, and how I initially decided to pursue an endovascular fellowship. There was a lot to like as I learned more about the field. It's a fast-growing field, with new catheters, balloons, stents, coils, and embolization materials being brought to the market each year. Patients generally do well with procedures. And I was technically pretty good in the biplane suite. I'm currently applying to mostly academic jobs; in general, academia treats patients with higher acuity and more complexity, and that's something I would like in a career. I also love teaching.",
+          },
+          {
+            q: "What do you wish someone had told you right after you matched?",
+            a: "Don't stress about residency. There's nothing you can do to make it shorter or less intense. Go and travel and don't think about medicine for the next few months.",
+          },
         ],
       },
     ],
