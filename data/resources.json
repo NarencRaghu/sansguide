@@ -7,8 +7,7 @@
     "access": "",
     "organization": "",
     "categories": [
-      "YouTube",
-      "Education"
+      "YouTube"
     ],
     "rawCategories": [
       "YouTube"
@@ -328,8 +327,7 @@
     "access": "",
     "organization": "",
     "categories": [
-      "YouTube",
-      "Application & Match Guidance"
+      "YouTube"
     ],
     "rawCategories": [
       "YouTube"
@@ -346,8 +344,7 @@
     "access": "",
     "organization": "",
     "categories": [
-      "YouTube",
-      "Application & Match Guidance"
+      "YouTube"
     ],
     "rawCategories": [
       "YouTube"
@@ -490,26 +487,6 @@
     "postLinks": []
   },
   {
-    "id": "r015",
-    "name": "BEYOND",
-    "description": "Free course exploring neurosurgery and the specialties it works with, offered online and in person",
-    "url": "https://www.beyondmeded.org/about",
-    "access": "Free; student registration required. Recordings restricted to student access. Confirm next cohort and eligibility for external/international students",
-    "organization": "Sonia Ajmera and Visish Srinivasan, co-founders",
-    "categories": [
-      "Mentorship & Networking",
-      "Education"
-    ],
-    "rawCategories": [
-      "Education; Mentorship and networking; Clinical exposure"
-    ],
-    "noHomeStatus": "no",
-    "sources": [
-      "Google"
-    ],
-    "postLinks": []
-  },
-  {
     "id": "r010",
     "name": "Brain & Spine Group Learn",
     "description": "Online neurosurgery education platform, including Foundations of Neurosurgical Subspecialties and training-camp material",
@@ -573,7 +550,7 @@
     "id": "r088",
     "name": "BRAINterns Annual Webinar Series at Lenox Hill Neurosurgery",
     "description": "Recurring neurosurgery webinar that features exposure and connection with neurosurgeons and researchers.",
-    "url": "https://www.brainterns.com/",
+    "url": "https://www.youtube.com/channel/UCUCAVzKkJ1ecHX9cxALDryA",
     "access": "The virtual series is open to anyone who is interested in learning. There is a sign-up link in the account's bio when the webinar is nearing.",
     "organization": "Lenox Hill Hospital/Northwell Neurosurgery",
     "categories": [
@@ -707,27 +684,6 @@
     "postLinks": []
   },
   {
-    "id": "r079",
-    "name": "CNS Medical Student Sub-Committee",
-    "description": "Opportunity for medical students to get involves in leadership with CNS",
-    "url": "https://www.cns.org/membership/medical-student",
-    "access": "CNS membership and application to become apart of the comitte.",
-    "organization": "Congress of Neurological Surgeons comittee.",
-    "categories": [
-      "Mentorship & Networking"
-    ],
-    "rawCategories": [
-      "Leadership and mentorship."
-    ],
-    "noHomeStatus": "no",
-    "sources": [
-      "Instagram"
-    ],
-    "postLinks": [
-      "https://www.instagram.com/p/DdH0acAK2Dg/?utm_source=ig_web_copy_link&dlrf=NTc4MTIwNjQ2YQ=="
-    ]
-  },
-  {
     "id": "r201",
     "name": "CNS Neurosurgery Survival Guide App",
     "description": "A quick-reference app for students and new residents covering high-yield neuroanatomy, functional neurosurgery, and neuroimaging.",
@@ -743,27 +699,6 @@
     "noHomeStatus": "unknown",
     "sources": [],
     "postLinks": []
-  },
-  {
-    "id": "r105",
-    "name": "CNS/WINS Medical Student Social",
-    "description": "In-person social held at the annual CNS meeting. Allows students to meet other students, attendings, and residents in the field and network.",
-    "url": "",
-    "access": "No formal application. It will be open to all who attend the annual CNS meeting.",
-    "organization": "CNS and WINS",
-    "categories": [
-      "Mentorship & Networking"
-    ],
-    "rawCategories": [
-      "Networking"
-    ],
-    "noHomeStatus": "no",
-    "sources": [
-      "Twitter"
-    ],
-    "postLinks": [
-      "https://x.com/WomenInNSGY/status/2103979600137372091?a=cMdran-HzVS4D-rJ6d4&s=20"
-    ]
   },
   {
     "id": "r072",
@@ -809,7 +744,7 @@
     "id": "r258",
     "name": "CUPID: Summer Translational Oncology Program",
     "description": "A roughly eight-week lab-based, equity-focused oncology research program at the Johns Hopkins Sidney Kimmel Comprehensive Cancer Center, where neuro-oncology projects are possible. Stipend varies by year.",
-    "url": "https://cupid.jhmi.edu/",
+    "url": "https://www.hopkinsmedicine.org/kimmel-cancer-center/education-training/medical-students",
     "access": "Rising second-year medical students.",
     "organization": "Johns Hopkins University",
     "categories": [
@@ -859,24 +794,6 @@
     "postLinks": [
       "https://www.reddit.com/r/medicalschool/comments/17um1vq/"
     ]
-  },
-  {
-    "id": "r208",
-    "name": "Dr. Nicole Moayeri on Mentorship in Neurosurgery",
-    "description": "",
-    "url": "https://www.youtube.com/watch?v=KZQce0XZ2cE",
-    "access": "",
-    "organization": "",
-    "categories": [
-      "YouTube",
-      "Mentorship & Networking"
-    ],
-    "rawCategories": [
-      "YouTube"
-    ],
-    "noHomeStatus": "unknown",
-    "sources": [],
-    "postLinks": []
   },
   {
     "id": "r222",
@@ -1234,7 +1151,8 @@
     "access": "Open latino individuals in medical school who are pursuing neurosurgery. There is no standard application.",
     "organization": "Sanjeev Herr, MD, MS/ Latinos in Neurosurgery",
     "categories": [
-      "Mentorship & Networking"
+      "Mentorship & Networking",
+      "Community"
     ],
     "rawCategories": [
       "Research, mentorship, networking",
@@ -1820,12 +1738,12 @@
     "id": "r011",
     "name": "NREF / AANS Early Career Neurosurgeons webinar series",
     "description": "Recorded webinars on neurosurgery careers and education for medical students and trainees",
-    "url": "https://nref.org/education/online-courses-webinars/",
+    "url": "https://www.youtube.com/playlist?list=PLRrYUcBdtXzrLzepbWlG_4w97GWTJErM7",
     "access": "Public archive linked on NREF's YouTube channel. Live events may require registration. Verify dates of individual episodes",
     "organization": "Founder not listed; Organizers: NREF and AANS Early Career Neurosurgeons Committee",
     "categories": [
-      "Education",
-      "Application & Match Guidance"
+      "YouTube",
+      "Education"
     ],
     "rawCategories": [
       "Education; Application and match guidance"
@@ -2009,7 +1927,7 @@
   {
     "id": "r071",
     "name": "Pre-Residency Neurosurgery Fellowship at UT Health",
-    "description": "Post-MD graduation fellowship that provides exposure to neurosurgery before residency pplications",
+    "description": "Pre-residency neurosurgery fellowship focused on operative techniques, neurotrauma and bedside care, and outpatient clinical experience at UTHealth Houston.",
     "url": "",
     "access": "MD required. Apply by email to Meredith.L.Hamilton@uth.tmc.edu",
     "organization": "UT Health Houston Neurosrugery Departmetn",
@@ -2163,12 +2081,13 @@
   {
     "id": "r086",
     "name": "Rutgers Annual Neurosurgery Research Symposium",
-    "description": "Annual research symposium that offers the change to learn from presenters and network. Can participate as a presenter or an attendee.",
+    "description": "Annual research symposium that offers the chance to learn from presenters and network. Can participate as a presenter or an attendee.",
     "url": "https://sites.rutgers.edu/neurological-surgery/neurosurgery-research-symposium/",
     "access": "Presenters must submit an application and abstract, attendees just have to register.",
     "organization": "Rutger's department of Neurological Surgery",
     "categories": [
-      "Education"
+      "Education",
+      "Mentorship & Networking"
     ],
     "rawCategories": [
       "Netowrking and education"
@@ -2220,12 +2139,13 @@
   {
     "id": "r104",
     "name": "Student National Medical Association (SNMA) Neurosurgery Interest Group",
-    "description": "National neurosurgery interest groups that offers mentorship, networking, and educational opportunities for medical students and pre-medical students interested in pursuing neurosurgery.",
+    "description": "National neurosurgery interest group that offers mentorship, networking, and educational opportunities for medical students and pre-medical students interested in pursuing neurosurgery.",
     "url": "https://snma.org/page/SIG",
     "access": "No formal application or restricted access. Students are encouraged to email neuro@snma.org to request access to the GroupMe.",
     "organization": "SNMA",
     "categories": [
-      "Mentorship & Networking"
+      "Mentorship & Networking",
+      "Community"
     ],
     "rawCategories": [
       "Mentorship, networking, education"
@@ -2434,27 +2354,6 @@
     ]
   },
   {
-    "id": "r098",
-    "name": "Tumor Section at CNS annual meeting",
-    "description": "A section at the annaul CNS symposium that allows students the change to learn about neurosurgical tumors and netowrk,",
-    "url": "https://www.cns.org/meetings-detail/joint-tumor-section-symposium",
-    "access": "Register for the annual CNS meeting online. Open to all students, residents, researchers, and attendings want to attend/learn.",
-    "organization": "AANS/CNS Joint Tumor Section",
-    "categories": [
-      "Mentorship & Networking"
-    ],
-    "rawCategories": [
-      "Networking, mentorship"
-    ],
-    "noHomeStatus": "no",
-    "sources": [
-      "Twitter"
-    ],
-    "postLinks": [
-      "https://x.com/NSTumorSection/status/2112242458318811301?s=20"
-    ]
-  },
-  {
     "id": "r064",
     "name": "UBC Functional Neuroanatomy",
     "description": "Free university-created neuroanatomy learning hub with 3D models, MRIs, interactive modules and videos.",
@@ -2496,23 +2395,6 @@
     "postLinks": [
       "https://www.instagram.com/p/DYSLO6MR_1g/?utm_source=ig_web_copy_link&obrf=NTc4MTIwNjQ2YQ=="
     ]
-  },
-  {
-    "id": "r207",
-    "name": "UC Davis Medical Student Summer Research Scholarship in Neurosurgery",
-    "description": "Nine-week, full-time neurosurgery research scholarship with mentorship, research, shadowing, and department education. UC Davis is one of the participating sites.",
-    "url": "https://health.ucdavis.edu/neurological-surgery/academic-programs/residency/",
-    "access": "Medical students entering their second year with a strong interest in neurosurgery and limited access to neurosurgical mentorship; in person, 40 hours per week.",
-    "organization": "University of California, Davis",
-    "categories": [
-      "Research Opportunities"
-    ],
-    "rawCategories": [
-      "Research"
-    ],
-    "noHomeStatus": "unknown",
-    "sources": [],
-    "postLinks": []
   },
   {
     "id": "r031",
@@ -2642,27 +2524,6 @@
     "postLinks": []
   },
   {
-    "id": "r093",
-    "name": "UWIN Scholarship ( Under represented women in neurosurgery",
-    "description": "Scholarship opportunity to support underrepresented women who are interested in pursuing neurosurgery.",
-    "url": "https://docs.google.com/forms/d/e/1FAIpQLScnynZ_0pXy23_33jcTXcsZMZ3akEWK_3-gEKEENdgocC3IKw/closedform",
-    "access": "Open to medical students and residents. There is a google form application to fill out that is linked in the post.",
-    "organization": "Underrepresented Women in Neurosurgery",
-    "categories": [
-      "Other Scholarships"
-    ],
-    "rawCategories": [
-      "Mentorship, education, networking"
-    ],
-    "noHomeStatus": "no",
-    "sources": [
-      "Instagram"
-    ],
-    "postLinks": [
-      "https://www.instagram.com/p/DPmKYFpDirR/?utm_source=ig_web_copy_link&psln=NTc4MTIwNjQ2YQ=="
-    ]
-  },
-  {
     "id": "r265",
     "name": "Vanderbilt Spine Outcomes Lab Internships",
     "description": "The Vanderbilt Spine Outcomes Lab offers two-month summer and year-long research internships focused on neurosurgical and orthopedic spine outcomes. Interns gain experience in data collection, database management, biostatistics, and manuscript preparation, with exposure to spinal surgery.",
@@ -2684,7 +2545,7 @@
     "id": "r050",
     "name": "Viktor’s Notes / NeurosurgeryResident.net",
     "description": "Free searchable neurosurgery learning notes and reference articles.",
-    "url": "https://neurosurgeryresident.net/",
+    "url": "http://www.neurosurgeryresident.net/",
     "access": "Free/public web browsing.",
     "organization": "Site author (individual; unconfirmed full name)",
     "categories": [
@@ -2814,27 +2675,6 @@
     "postLinks": []
   },
   {
-    "id": "r102",
-    "name": "WINS Medical Student Committee Leadership",
-    "description": "National leadership opportunity to serve on the WINS medical student committee. Connects medical students with the neurosurgery community and fosters involvement. Students colaborate with other medical students on WINS initiatives.",
-    "url": "https://neurosurgerywins.org/medical-students/",
-    "access": "Online application when the cycle opens. Open to all medical students.",
-    "organization": "WINS",
-    "categories": [
-      "Mentorship & Networking"
-    ],
-    "rawCategories": [
-      "Leadership, networking"
-    ],
-    "noHomeStatus": "no",
-    "sources": [
-      "Twitter"
-    ],
-    "postLinks": [
-      "https://x.com/Inside_TheMatch/status/1665505280346537986?s=20"
-    ]
-  },
-  {
     "id": "r004",
     "name": "WINS Mentorship Program",
     "description": "Connects medical students with neurosurgery mentors for career and application guidance",
@@ -2857,8 +2697,8 @@
   {
     "id": "r095",
     "name": "WINS Scrubbed Out",
-    "description": "Virtual mentorship platform that connects medical students with neurosurgery residents. It is a casual space that allows students the opportunity to ask questions and learn.",
-    "url": "",
+    "description": "Happening monthly, check out WINS social media for more info. A casual, engaging space for medical students to connect with neurosurgery residents, ask questions, and learn more about the field.",
+    "url": "https://www.instagram.com/womeninnsgy/",
     "access": "Sign up form prior to the event",
     "organization": "WINS resident comittee",
     "categories": [
@@ -2900,8 +2740,8 @@
   {
     "id": "r068",
     "name": "Women in Neurosurgery (WINS) Mentorship In a Minute",
-    "description": "One-on-one virtual mentorship meetings between medical students and resdients/fellows.",
-    "url": "",
+    "description": "One-on-one virtual mentorship meetings between medical students and residents/fellows.",
+    "url": "https://neurosurgerywins.org/event/cns-mentorship-in-a-minute/",
     "access": "Online application. Sign-up form open prior to event",
     "organization": "Comittee of WINS",
     "categories": [
@@ -2955,6 +2795,57 @@
     ],
     "rawCategories": [
       "Scholarship"
+    ],
+    "noHomeStatus": "unknown",
+    "sources": [],
+    "postLinks": []
+  },
+  {
+    "id": "r266",
+    "name": "Underrepresented Women in Neurosurgery (U.W.I.N.)",
+    "description": "An organization supporting underrepresented women pursuing neurosurgery, with updates and community shared through their Instagram.",
+    "url": "https://www.instagram.com/uwin_neuro/",
+    "access": "",
+    "organization": "",
+    "categories": [
+      "Community"
+    ],
+    "rawCategories": [
+      "Community"
+    ],
+    "noHomeStatus": "unknown",
+    "sources": [],
+    "postLinks": []
+  },
+  {
+    "id": "r267",
+    "name": "Women in Neurosurgery (WINS)",
+    "description": "The Women in Neurosurgery community, with mentorship, events, and updates shared through their Instagram.",
+    "url": "https://www.instagram.com/womeninnsgy/",
+    "access": "",
+    "organization": "",
+    "categories": [
+      "Community"
+    ],
+    "rawCategories": [
+      "Community"
+    ],
+    "noHomeStatus": "unknown",
+    "sources": [],
+    "postLinks": []
+  },
+  {
+    "id": "r268",
+    "name": "The American Society of Black Neurosurgeons",
+    "description": "An organization supporting Black neurosurgeons and trainees, including the Neuro Mentoring Matters mentorship program.",
+    "url": "https://amsobns.org/neuro-mentoring-matters",
+    "access": "",
+    "organization": "",
+    "categories": [
+      "Community"
+    ],
+    "rawCategories": [
+      "Community"
     ],
     "noHomeStatus": "unknown",
     "sources": [],
