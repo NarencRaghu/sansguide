@@ -26,7 +26,11 @@ function PersonCard({ person }: { person: AdvicePerson }) {
       )}
       <div>
         <p className="text-lg font-semibold text-navy-900">{person.name}</p>
-        <p className="mt-0.5 text-sm text-navy-500">{person.role}</p>
+        <div className="mt-1 space-y-0.5 text-sm text-navy-500">
+          {person.role.split(";").map((line, i) => (
+            <p key={i}>{line.trim()}</p>
+          ))}
+        </div>
       </div>
     </div>
   );
