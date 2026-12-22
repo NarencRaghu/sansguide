@@ -1,13 +1,5 @@
 import Link from "next/link";
-import {
-  Users,
-  FlaskConical,
-  GraduationCap,
-  ClipboardCheck,
-  Network,
-  Heart,
-  ArrowRight,
-} from "lucide-react";
+import { Heart, ArrowRight } from "lucide-react";
 import { ResourceCard } from "@/components/ResourceCard";
 import { resources } from "@/lib/data";
 import type { Resource } from "@/lib/types";
@@ -18,71 +10,33 @@ export const metadata = {
     "Resources for medical students without a home neurosurgery residency program: mentorship, research, applications, and connections.",
 };
 
-interface Section {
-  key: string;
-  title: string;
-  blurb: string;
-  icon: typeof Users;
-  categories: string[];
-}
-
-const SECTIONS: Section[] = [
-  {
-    key: "mentorship",
-    title: "Finding mentorship",
-    blurb:
-      "Programs that pair you with neurosurgery mentors when your school has no faculty to connect you.",
-    icon: Users,
-    categories: ["Mentorship & Networking"],
-  },
-  {
-    key: "research",
-    title: "Finding research opportunities",
-    blurb:
-      "Summer programs, research years, and collaborative teams that welcome students from any institution.",
-    icon: FlaskConical,
-    categories: ["Research Opportunities"],
-  },
-  {
-    key: "fellowships",
-    title: "Research-year fellowships",
-    blurb:
-      "Dedicated gap-year and research-fellow positions, some created specifically for students without a home program.",
-    icon: GraduationCap,
-    categories: ["Research fellow position"],
-  },
-  {
-    key: "applications",
-    title: "Preparing for residency applications",
-    blurb:
-      "Match data, application timelines, and specialty-specific guidance to help you apply competitively.",
-    icon: ClipboardCheck,
-    categories: ["Application & Match Guidance"],
-  },
-  {
-    key: "connections",
-    title: "Building professional connections",
-    blurb:
-      "Interest groups, societies, and communities where you can meet students, residents, and attendings.",
-    icon: Network,
-    categories: ["Community", "Mentorship & Networking"],
-  },
+/** Categories relevant to students without a home program. */
+const RELEVANT_CATEGORIES = [
+  "Mentorship & Networking",
+  "Research Opportunities",
+  "Research fellow position",
+  "Application & Match Guidance",
+  "Community",
 ];
 
 function isBuiltForNoHome(r: Resource) {
   return r.noHomeStatus === "yes" || r.noHomeStatus === "encouraged";
 }
 
-function sectionResources(section: Section) {
+function pageResources() {
   const list = resources.filter((r) =>
-    r.categories.some((c) => section.categories.includes(c))
+    r.categories.some((c) => RELEVANT_CATEGORIES.includes(c))
   );
-  const specific = list.filter(isBuiltForNoHome);
-  const general = list.filter((r) => !isBuiltForNoHome(r));
+  const sortByName = (a: Resource, b: Resource) =>
+    a.name.localeCompare(b.name);
+  const specific = list.filter(isBuiltForNoHome).sort(sortByName);
+  const general = list.filter((r) => !isBuiltForNoHome(r)).sort(sortByName);
   return { specific, general };
 }
 
 export default function NoHomeProgramPage() {
+  const { specific, general } = pageResources();
+
   return (
     <div>
       {/* Hero */}
@@ -104,55 +58,42 @@ export default function NoHomeProgramPage() {
         </div>
       </section>
 
-      <div className="mx-auto max-w-7xl space-y-16 px-4 py-14 sm:px-6 lg:px-8">
-        {SECTIONS.map((section) => {
-          const { specific, general } = sectionResources(section);
-          const Icon = section.icon;
-          if (specific.length === 0 && general.length === 0) return null;
-          return (
-            <section key={section.key} id={section.key}>
-              <div className="mb-6 flex items-start gap-4">
-                <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg bg-navy-50 text-navy-700">
-                  <Icon className="h-5.5 w-5.5" strokeWidth={1.75} />
-                </span>
-                <div>
-                  <h2 className="text-xl font-bold tracking-tight text-navy-900 sm:text-2xl">
-                    {section.title}
-                  </h2>
-                  <p className="mt-1 max-w-2xl text-sm text-navy-500">
-                    {section.blurb}
-                  </p>
-                </div>
-              </div>
+      <div className="mx-auto max-w-7xl space-y-14 px-4 py-14 sm:px-6 lg:px-8">
+        {/* Built for students without a home program */}
+        {specific.length > 0 && (
+          <section id="no-home">
+            <h2 className="text-xl font-bold tracking-tight text-navy-900 sm:text-2xl">
+              Built for students without a home program
+            </h2>
+            <p className="mt-1 max-w-2xl text-sm text-navy-500">
+              Programs and communities created specifically for students who do
+              not have a neurosurgery department at their school.
+            </p>
+            <div className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+              {specific.map((r) => (
+                <ResourceCard key={r.id} resource={r} />
+              ))}
+            </div>
+          </section>
+        )}
 
-              {specific.length > 0 && (
-                <div className="mb-8">
-                  <h3 className="mb-3 text-sm font-semibold uppercase tracking-wide text-teal-700">
-                    Built for students without a home program
-                  </h3>
-                  <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-                    {specific.map((r) => (
-                      <ResourceCard key={r.id} resource={r} />
-                    ))}
-                  </div>
-                </div>
-              )}
-
-              {general.length > 0 && (
-                <div>
-                  <h3 className="mb-3 text-sm font-semibold uppercase tracking-wide text-navy-400">
-                    Open to all students
-                  </h3>
-                  <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-                    {general.map((r) => (
-                      <ResourceCard key={r.id} resource={r} />
-                    ))}
-                  </div>
-                </div>
-              )}
-            </section>
-          );
-        })}
+        {/* Open to all students */}
+        {general.length > 0 && (
+          <section id="open-to-all">
+            <h2 className="text-xl font-bold tracking-tight text-navy-900 sm:text-2xl">
+              Open to all students
+            </h2>
+            <p className="mt-1 max-w-2xl text-sm text-navy-500">
+              Mentorship, research, application, and community resources that
+              welcome students from any institution.
+            </p>
+            <div className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+              {general.map((r) => (
+                <ResourceCard key={r.id} resource={r} />
+              ))}
+            </div>
+          </section>
+        )}
 
         <div className="rounded-xl border border-navy-100 bg-navy-50/50 p-8 text-center">
           <h2 className="text-lg font-semibold text-navy-900">
