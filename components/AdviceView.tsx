@@ -80,6 +80,13 @@ export function AdviceView() {
   const track =
     ADVICE_TRACKS.find((t) => t.slug === active) ?? ADVICE_TRACKS[0];
 
+  function selectTrack(slug: string) {
+    setActive(slug);
+    if (typeof window !== "undefined") {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+  }
+
   return (
     <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
       <header className="mx-auto mb-10 max-w-3xl text-center">
@@ -130,7 +137,7 @@ export function AdviceView() {
                   <button
                     key={t.slug}
                     type="button"
-                    onClick={() => setActive(t.slug)}
+                    onClick={() => selectTrack(t.slug)}
                     className={`flex w-full items-center border-l-2 py-2 pl-3 pr-2 text-left text-sm transition-colors ${
                       isActive
                         ? "border-teal-500 font-medium text-navy-900"
