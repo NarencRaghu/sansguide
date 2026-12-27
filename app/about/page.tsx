@@ -49,9 +49,9 @@ export default function AboutPage() {
         </section>
 
         <section>
-          <h2 className="text-xl font-semibold text-navy-900">What is SANS?</h2>
+          <h2 className="text-xl font-semibold text-navy-900">What is SAN?</h2>
           <p className="mt-3 leading-relaxed text-navy-600">
-            SANS stands for Student Access to NeuroSurgery. The guide covers
+            SAN stands for Student Access to NeuroSurgery. The guide covers
             anything that can help a medical student explore and prepare for
             neurosurgery. That includes learning materials, research
             opportunities, mentorship programs, away rotations, conferences,
