@@ -5,7 +5,7 @@ import type { Conference } from "@/lib/types";
 export const metadata = {
   title: "Conferences | SAN Guide",
   description:
-    "Neurosurgery conferences where medical students can present research posters and oral presentations, organized by tier.",
+    "Neurosurgery conferences where medical students can present research posters and oral presentations.",
 };
 
 function ConferenceRow({ conference }: { conference: Conference }) {
@@ -59,14 +59,9 @@ export default function ConferencesPage() {
         {conferenceTiers.map((tier) => (
           <section key={tier.tier}>
             <div className="mb-5 border-b border-navy-100 pb-3">
-              <div className="flex items-center gap-3">
-                <span className="rounded-full bg-navy-700 px-2.5 py-0.5 text-xs font-semibold text-white">
-                  {tier.tier}
-                </span>
-                <h2 className="text-xl font-bold tracking-tight text-navy-900">
-                  {tier.title}
-                </h2>
-              </div>
+              <h2 className="text-xl font-bold tracking-tight text-navy-900">
+                {tier.title}
+              </h2>
               <p className="mt-2 text-sm text-navy-500">{tier.blurb}</p>
             </div>
 
