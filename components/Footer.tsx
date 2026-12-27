@@ -87,8 +87,7 @@ export function Footer() {
         </div>
 
         <div className="mt-10 border-t border-navy-100 pt-6 text-xs text-navy-400">
-          © {new Date().getFullYear()} SAN Guide · Student Access to
-          NeuroSurgery
+          © 2027 SAN Guide · Student Access to NeuroSurgery
         </div>
       </div>
     </footer>
