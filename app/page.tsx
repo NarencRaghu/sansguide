@@ -37,7 +37,7 @@ export default function HomePage() {
             <div className="mt-5 max-w-xl space-y-4 text-pretty leading-relaxed text-navy-50/90">
               <p>
                 SAN Guide was created by a group of medical students at Rosalind
-                Franklin University of Medicine and Science and the University
+                Franklin University of Medicine &amp; Science and the University
                 of Illinois Chicago. We wanted to make neurosurgery resources
                 easier to find, so we gathered them all in one place.
               </p>
