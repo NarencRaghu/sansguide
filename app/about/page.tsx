@@ -165,6 +165,17 @@ export default function AboutPage() {
             resource&apos;s official website.
           </p>
         </section>
+
+        <section>
+          <h2 className="text-xl font-semibold text-navy-900">
+            Acknowledgments
+          </h2>
+          <p className="mt-3 leading-relaxed text-navy-600">
+            We are sincerely thankful to the Department of Neurosurgery at
+            Loyola University Medical Center for their support and mentorship as
+            we built this guide.
+          </p>
+        </section>
       </div>
     </div>
   );
