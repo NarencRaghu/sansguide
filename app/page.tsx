@@ -87,11 +87,6 @@ export default function HomePage() {
             <h2 className="text-2xl font-bold tracking-tight text-navy-900 sm:text-3xl">
               Explore by Category
             </h2>
-            <p className="mt-3 text-navy-600">
-              Focused collections to help you find exactly what you need,
-              whether you&apos;re looking for a mentor, a research year, or a way
-              to get into the operating room.
-            </p>
           </div>
 
           <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
