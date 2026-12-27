@@ -14,7 +14,7 @@ export const metadata = {
 const RELEVANT_CATEGORIES = [
   "Mentorship & Networking",
   "Research Opportunities",
-  "Research fellow position",
+  "Research Fellow Positions",
   "Application & Match Guidance",
   "Community",
 ];

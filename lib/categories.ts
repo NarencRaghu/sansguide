@@ -27,7 +27,7 @@ export const CATEGORIES: CategoryMeta[] = [
     slug: "mentorship-networking",
     name: "Mentorship & Networking",
     description:
-      "Mentorship programs and professional networking opportunities.",
+      "Mentorship programs and events where you can meet residents and faculty.",
     icon: Users,
     href: "/resources?category=Mentorship+%26+Networking",
   },
@@ -35,7 +35,7 @@ export const CATEGORIES: CategoryMeta[] = [
     slug: "research-opportunities",
     name: "Research Opportunities",
     description:
-      "Research programs, summer research, and other research experiences.",
+      "Summer programs and other mentored research for medical students.",
     icon: FlaskConical,
     href: "/resources?category=Research+Opportunities",
   },
@@ -43,7 +43,7 @@ export const CATEGORIES: CategoryMeta[] = [
     slug: "education",
     name: "Education",
     description:
-      "Neurosurgical anatomy, operative videos, lectures, and educational platforms.",
+      "Anatomy tools, surgical videos, webinars, podcasts, and apps for learning neurosurgery.",
     icon: BookOpen,
     href: "/resources?category=Education",
   },
@@ -51,7 +51,7 @@ export const CATEGORIES: CategoryMeta[] = [
     slug: "application-match-guidance",
     name: "Application & Match Guidance",
     description:
-      "Residency application advice, match guidance, and preparation resources.",
+      "Match data, program directories, and advice on applications and interviews.",
     icon: ClipboardCheck,
     href: "/resources?category=Application+%26+Match+Guidance",
   },
@@ -59,7 +59,7 @@ export const CATEGORIES: CategoryMeta[] = [
     slug: "community",
     name: "Community",
     description:
-      "Student interest groups, organizations, and online communities.",
+      "Student interest groups, organizations, and online groups you can join.",
     icon: MessageSquare,
     href: "/resources?category=Community",
   },
@@ -67,37 +67,37 @@ export const CATEGORIES: CategoryMeta[] = [
     slug: "without-a-home-program",
     name: "Without a Home Program",
     description:
-      "Resources especially useful for students without a home neurosurgery program.",
+      "Resources especially helpful if your school has no neurosurgery residency program.",
     icon: Compass,
     href: "/no-home-program",
   },
   {
     slug: "youtube",
     name: "YouTube",
-    description: "Educational channels, lectures, and videos.",
+    description: "Videos on sub-internships, interviews, research, and matching into neurosurgery.",
     icon: Youtube,
     href: "/resources?category=YouTube",
   },
   {
     slug: "research-fellowships",
-    name: "Research fellow position",
-    description: "Research-year opportunities and research fellow positions.",
+    name: "Research Fellow Positions",
+    description: "Full-time research positions, often for students taking a research year.",
     icon: GraduationCap,
     href: "/research-fellowships",
   },
   {
     slug: "other-scholarships",
-    name: "Other Scholarships",
+    name: "Scholarships & Rotation Funding",
     description:
-      "Travel grants, rotation scholarships, and other funding for students.",
+      "Scholarships and funding, mostly for visiting neurosurgery rotations.",
     icon: Award,
-    href: "/resources?category=Other+Scholarships",
+    href: "/resources?category=Scholarships+%26+Rotation+Funding",
   },
   {
     slug: "conferences",
     name: "Conferences",
     description:
-      "Meetings where medical students can present research posters and oral presentations.",
+      "Meetings where medical students can present posters and give talks.",
     icon: CalendarDays,
     href: "/conferences",
   },
@@ -105,7 +105,7 @@ export const CATEGORIES: CategoryMeta[] = [
     slug: "advice",
     name: "Advice",
     description:
-      "Guidance from students, residents, and a program director on the path to neurosurgery.",
+      "Personal advice from students, residents, and a program director.",
     icon: MessagesSquare,
     href: "/advice",
   },
@@ -115,11 +115,11 @@ export const CATEGORIES: CategoryMeta[] = [
 export const DIRECTORY_CATEGORIES = [
   "Mentorship & Networking",
   "Research Opportunities",
-  "Research fellow position",
+  "Research Fellow Positions",
   "Education",
   "Application & Match Guidance",
   "Community",
   "Without a Home Program",
   "YouTube",
-  "Other Scholarships",
+  "Scholarships & Rotation Funding",
 ];
