@@ -3,7 +3,7 @@
 @tailwind utilities;
 
 :root {
-  --font-jakarta: "Inter", system-ui, sans-serif;
+  --font-jakarta: "Public Sans", system-ui, sans-serif;
 }
 
 html {
